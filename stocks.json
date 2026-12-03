@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-03T04:54:44.016Z",
+  "updatedAt": "2026-12-03T15:42:44.753Z",
   "indexes": {
     "^GSPC": {
       "symbol": "^GSPC",
       "type": "index",
       "name": "S&P 500",
-      "asOf": "2026-12-02T21:00:00.000Z",
-      "price": 7401.26,
-      "change": -2.94,
-      "changePercent": -0.0397,
-      "high": 7427.36,
-      "low": 7381.75,
-      "open": 7390.68017578125,
-      "prevClose": 7404.2001953125,
+      "asOf": "2026-12-03T15:42:39.000Z",
+      "price": 7371.1,
+      "change": -30.16,
+      "changePercent": -0.4075,
+      "high": 7386.79,
+      "low": 7345.47,
+      "open": 7356.759765625,
+      "prevClose": 7401.259765625,
       "week52High": 7844.52,
       "week52Low": 6316.91,
-      "volume": "2.9B",
+      "volume": "726.9M",
       "sparklineData": [
         7568.919921875,
         7688.6201171875,
@@ -37,7 +37,8 @@
         7297.490234375,
         7344.72998046875,
         7404.2001953125,
-        7401.259765625
+        7401.259765625,
+        7371.10009765625
       ],
       "sector": "",
       "marketCap": "",
@@ -58,17 +59,17 @@
       "symbol": "^DJI",
       "type": "index",
       "name": "Dow Jones",
-      "asOf": "2026-12-02T21:30:11.000Z",
-      "price": 51257.32,
-      "change": 321.99,
-      "changePercent": 0.6322,
-      "high": 51429.33,
-      "low": 50952.09,
-      "open": 50952.08984375,
-      "prevClose": 50935.328125,
+      "asOf": "2026-12-03T15:42:40.000Z",
+      "price": 50967.01,
+      "change": -290.31,
+      "changePercent": -0.5664,
+      "high": 51052.04,
+      "low": 50736.04,
+      "open": 50853.1015625,
+      "prevClose": 51257.3203125,
       "week52High": 54744.33,
       "week52Low": 45057.28,
-      "volume": "538.0M",
+      "volume": "168.6M",
       "sparklineData": [
         51786.71875,
         53356.12109375,
@@ -90,7 +91,8 @@
         50774.94140625,
         50823.73046875,
         50935.328125,
-        51257.3203125
+        51257.3203125,
+        50967.01171875
       ],
       "sector": "",
       "marketCap": "",
@@ -111,17 +113,17 @@
       "symbol": "^IXIC",
       "type": "index",
       "name": "Nasdaq",
-      "asOf": "2026-12-02T22:15:59.000Z",
-      "price": 24689.012,
-      "change": -111.04,
-      "changePercent": -0.4477,
-      "high": 24782.672,
-      "low": 24551.676,
-      "open": 24681.474609375,
-      "prevClose": 24800.05078125,
+      "asOf": "2026-12-03T15:42:38.000Z",
+      "price": 24658.424,
+      "change": -30.59,
+      "changePercent": -0.1239,
+      "high": 24716.479,
+      "low": 24506.615,
+      "open": 24566.87109375,
+      "prevClose": 24689.009765625,
       "week52High": 27722.75,
       "week52Low": 20690.25,
-      "volume": "7.6B",
+      "volume": "3.8B",
       "sparklineData": [
         25372.009765625,
         25736.509765625,
@@ -143,7 +145,8 @@
         24129.5,
         24479.2109375,
         24800.05078125,
-        24689.01171875
+        24689.009765625,
+        24658.423828125
       ],
       "sector": "",
       "marketCap": "",
@@ -165,13 +168,13 @@
     "AAPL": {
       "symbol": "AAPL",
       "type": "stock",
-      "price": 350.95,
-      "change": -0.24,
-      "changePercent": -0.0683,
-      "high": 352.305,
-      "low": 349.46,
-      "open": 352.07,
-      "prevClose": 351.19,
+      "price": 344.75,
+      "change": -6.2,
+      "changePercent": -1.7666,
+      "high": 349.485,
+      "low": 343.72,
+      "open": 349.2825,
+      "prevClose": 350.95,
       "name": "Apple Inc.",
       "sector": "Technology",
       "marketCap": "$5.10T",
@@ -187,34 +190,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+          "headline": "Artisanal PV Imagines Solar Carport Configuration for Apocalypse Bunker",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=4b759e55677ff730eb6bf9ae605eb5e210f937be5f3583b14738916731debc6c"
+          "url": "https://finnhub.io/api/news?id=37f01c3ca3eca2a870d3612aba71c01eb63b84e02d50ea91908daa5c0c985bcb"
         },
         {
-          "headline": "What Is Apple (AAPL) Planning With AI Chatbots For Hardware Shopping?",
+          "headline": "What Is Apple No Longer Telling You?",
           "source": "Yahoo",
-          "timeAgo": "4h ago",
-          "url": "https://finnhub.io/api/news?id=1398b69e5746ecde640049b5d7ef1572544fe8a5cea7f251705eed159a23c7d7"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=fad37da6bf8c72ab11979c11003dbfa002ce1dc22c96aa8dcf12f4a18e55c37c"
         },
         {
-          "headline": "RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
+          "headline": "Apple’s iPhone Duo closes in on Samsung’s Fold8 in early sales",
           "source": "Yahoo",
-          "timeAgo": "5h ago",
-          "url": "https://finnhub.io/api/news?id=03e99e9157ce089cc8c3c9c4441422bd67d46c74a969a1cf19534e9cba696a0f"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=c76533155b2d74dcdcfd291ca15f6bede46537df687c12dbebd7584a51d6a2bd"
         },
         {
-          "headline": "Jensen Huang returns to offense ahead of his Senate testimony",
+          "headline": "How Investors May Respond To Apple (AAPL) Backing Quantum Safe Encryption",
           "source": "Yahoo",
-          "timeAgo": "6h ago",
-          "url": "https://finnhub.io/api/news?id=15dc9f5c13d5172ba8e09742715d37abe6adf06cd47303ad2bd110071c7c23e7"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=5012b10b1d3b98c8ab4e82d1cf900fe84d46fbf83bf4c26100f4580b0d087624"
         },
         {
-          "headline": "A look back on Warren Buffett's history of tech investing",
+          "headline": "Crypto stocks slide as quantum and cybersecurity shares rally on encryption fears",
           "source": "Yahoo",
-          "timeAgo": "6h ago",
-          "url": "https://finnhub.io/api/news?id=374ac2a2a4e310be6435ca00dba505de1dfe1c43a4690fc07fe851486fcf01f1"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=1920b6d0762c9ce814fb0c3df33fef69bf9cc2ac5c16ea9afe4daab5f5346752"
         }
       ],
       "earnings": [
@@ -251,13 +254,13 @@
     "GOOGL": {
       "symbol": "GOOGL",
       "type": "stock",
-      "price": 291.63,
-      "change": -8.345,
-      "changePercent": -2.7819,
-      "high": 299.935,
-      "low": 290.8,
-      "open": 298.42,
-      "prevClose": 299.975,
+      "price": 290.52,
+      "change": -1.11,
+      "changePercent": -0.3806,
+      "high": 291.48,
+      "low": 288.772,
+      "open": 290.265,
+      "prevClose": 291.63,
       "name": "Alphabet Inc.",
       "sector": "Media",
       "marketCap": "$3.59T",
@@ -273,34 +276,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Google gives American parents 3 new ways to manage screen time",
+          "headline": "Millennium Added $1B+ to Broadcom While Dalio Cut Marvell Again—Why Hedge Funds Favor Broadcom’s Scale",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=a0c3281dc9f8737f82184a4402c477b70f650581ac11bc2f799015eae9d1e005"
+          "url": "https://finnhub.io/api/news?id=6976a0c56f59a54eefa1195a374138c1abd0115b3a13f40f056d4046d35fa93c"
         },
         {
-          "headline": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+          "headline": "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=4b759e55677ff730eb6bf9ae605eb5e210f937be5f3583b14738916731debc6c"
+          "url": "https://finnhub.io/api/news?id=17a76c0f39e55fbbaf58bca9bde90724a436327175a44647617e559911a5926b"
         },
         {
-          "headline": "Jeff Bezos Stock Portfolio: 5 Best Stock Picks",
+          "headline": "Shots Fired: Jim Chanos Says Tesla’s FSD Is “Still at Level 2” After 12 Years",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=7c0eb0e70f406779821096f7374f91108d8246d01c0b55bdd5e287c37d8cf273"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=3daec3da63fff565dc34ff966dcbd24fb15273a878b4c324d7c00d626e54591a"
         },
         {
-          "headline": "Alphabet Stock (GOOGL) Looks Attractive Heading into 2027",
+          "headline": "Gold and Silver Climb Amid Crypto Chaos: Are They the Safest Bets Now?",
           "source": "Yahoo",
-          "timeAgo": "4h ago",
-          "url": "https://finnhub.io/api/news?id=0f048b0febce5eea20e51f25d5104abe40e3a110f6a641fbe5d72622ffd25b22"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=befe2d29107c522d23815df2614ddbb11c6b9707ad613948962b9afa8aa00752"
         },
         {
-          "headline": "WESCAN GOLDFIELDS ANNOUNCES EXTENSION OF SENERGY MARKETING AGREEMENT AND ENGAGEMENT OF INVESTING NEWS NETWORK",
+          "headline": "How Investors May Respond To Apple (AAPL) Backing Quantum Safe Encryption",
           "source": "Yahoo",
-          "timeAgo": "5h ago",
-          "url": "https://finnhub.io/api/news?id=bdb501041947c4fc0b4b58d4f4ecb55e8c7b49fc4361060aca42dba5f5e5ed6b"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=5012b10b1d3b98c8ab4e82d1cf900fe84d46fbf83bf4c26100f4580b0d087624"
         }
       ],
       "earnings": [
@@ -337,13 +340,13 @@
     "MSFT": {
       "symbol": "MSFT",
       "type": "stock",
-      "price": 476.54,
-      "change": 1.08,
-      "changePercent": 0.2271,
-      "high": 478.22,
-      "low": 468.065,
-      "open": 475.95,
-      "prevClose": 475.46,
+      "price": 467.56,
+      "change": -8.98,
+      "changePercent": -1.8844,
+      "high": 471.535,
+      "low": 465.51,
+      "open": 471.535,
+      "prevClose": 476.54,
       "name": "Microsoft Corporation",
       "sector": "Technology",
       "marketCap": "$3.54T",
@@ -359,34 +362,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+          "headline": "Artisanal PV Imagines Solar Carport Configuration for Apocalypse Bunker",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=4b759e55677ff730eb6bf9ae605eb5e210f937be5f3583b14738916731debc6c"
+          "url": "https://finnhub.io/api/news?id=37f01c3ca3eca2a870d3612aba71c01eb63b84e02d50ea91908daa5c0c985bcb"
         },
         {
-          "headline": "​​SNOW Stock Pops On Higher Product Revenue Forecast, Expanded Azure Deal — What’s The Nebius Connection?",
+          "headline": "Snowflake shares rise as revenue beat and AI demand offset earnings miss",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=5aa3a6cf6e000f5855078b6b8e126fc838eb7471f040962991e2d497a3feb1c5"
+          "url": "https://finnhub.io/api/news?id=90cbcf64c7fc782194204af6fa78cdb39ab0788edd57cf3ea48a3465a6c73589"
         },
         {
-          "headline": "What Snowflake (SNOW) Said on Its Q3 Earnings Call",
+          "headline": "Gold and Silver Climb Amid Crypto Chaos: Are They the Safest Bets Now?",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=82c2638363143d1d91ad74b32e246e2ee5bd1b523f7f03173f4e26a27968f381"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=befe2d29107c522d23815df2614ddbb11c6b9707ad613948962b9afa8aa00752"
         },
         {
-          "headline": "RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
+          "headline": "Can Microsoft (MSFT) Be Undervalued If AI Spending Keeps Rising?",
           "source": "Yahoo",
-          "timeAgo": "5h ago",
-          "url": "https://finnhub.io/api/news?id=03e99e9157ce089cc8c3c9c4441422bd67d46c74a969a1cf19534e9cba696a0f"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=0764c4a35528e27828170e37db3555e51ad8da73954d5c88516aab00c8a87929"
         },
         {
-          "headline": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
+          "headline": "How Investors May Respond To Apple (AAPL) Backing Quantum Safe Encryption",
           "source": "Yahoo",
-          "timeAgo": "6h ago",
-          "url": "https://finnhub.io/api/news?id=f5fcf4f8887e1d7e6569331220363e86447daac76b7cfddfc9172240a516c78f"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=5012b10b1d3b98c8ab4e82d1cf900fe84d46fbf83bf4c26100f4580b0d087624"
         }
       ],
       "earnings": [
@@ -423,13 +426,13 @@
     "AMZN": {
       "symbol": "AMZN",
       "type": "stock",
-      "price": 262.47,
-      "change": -0.01,
-      "changePercent": -0.0038,
-      "high": 267,
-      "low": 260.8907,
-      "open": 264.95,
-      "prevClose": 262.48,
+      "price": 258.02,
+      "change": -4.45,
+      "changePercent": -1.6954,
+      "high": 259.7875,
+      "low": 255.176,
+      "open": 259.7875,
+      "prevClose": 262.47,
       "name": "Amazon.com Inc",
       "sector": "Retail",
       "marketCap": "$2.84T",
@@ -445,34 +448,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+          "headline": "PNK Group Announces Plans for 4.6 Million-Square-Foot PNK Mountain Valley Industrial Park in Pennsylvania",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=4b759e55677ff730eb6bf9ae605eb5e210f937be5f3583b14738916731debc6c"
+          "url": "https://finnhub.io/api/news?id=d1cf663d708670ecb93381910c73f2f1baa36832c45546ae6de3b49455637328"
         },
         {
-          "headline": "Amazon Owns 11% of Rivian (RIVN). Is It the Riskiest Bet in Bezos’ Portfolio?",
+          "headline": "Shots Fired: Jim Chanos Says Tesla’s FSD Is “Still at Level 2” After 12 Years",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=8c87d546fddf69d9ddb4b54e4919747c656db3ec1eae6de16d77a9af1bbc074a"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=3daec3da63fff565dc34ff966dcbd24fb15273a878b4c324d7c00d626e54591a"
         },
         {
-          "headline": "Jeff Bezos Stock Portfolio: 5 Best Stock Picks",
+          "headline": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=7c0eb0e70f406779821096f7374f91108d8246d01c0b55bdd5e287c37d8cf273"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=eb663b9dabdb9aaf9a0615970fab2d8e67c448e34072d54a25573b74e6b8d99b"
         },
         {
-          "headline": "Are We Launching Too Many Satellites Into Space?",
+          "headline": "Bernie Sanders Declares AI “a National Emergency.” Anthropic Stock Rose Anyway, and the Reason Is Simple",
           "source": "Yahoo",
-          "timeAgo": "4h ago",
-          "url": "https://finnhub.io/api/news?id=97434a684949980a6bbfe3503318c214b102494902d0bbbcab02790fb86bf033"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=a93122843e86405adc18c2f11ab7a54bbc87e5264ecb9114643ed693c3a2d36f"
         },
         {
-          "headline": "TEAMSTERS TO PROTEST AMAZON IN CHICAGO",
+          "headline": "What Is Netskope (NTSK) Really Adding With Its New Cloud And AI Security Launch?",
           "source": "Yahoo",
-          "timeAgo": "5h ago",
-          "url": "https://finnhub.io/api/news?id=3f38c861c354c3e132d5f4c29b13610a6163e13204e378bf203104c6c0841922"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=7e18bf130ae4f89498cc271ffb22098b483da1531ae62b4d16137901a880d5e9"
         }
       ],
       "earnings": [
@@ -509,13 +512,13 @@
     "TSLA": {
       "symbol": "TSLA",
       "type": "stock",
-      "price": 424.59,
-      "change": 0.13,
-      "changePercent": 0.0306,
-      "high": 427.86,
-      "low": 415.43,
-      "open": 419.925,
-      "prevClose": 424.46,
+      "price": 425.01,
+      "change": 0.42,
+      "changePercent": 0.0989,
+      "high": 426.5,
+      "low": 418.08,
+      "open": 421.3975,
+      "prevClose": 424.59,
       "name": "Tesla Inc",
       "sector": "Automobiles",
       "marketCap": "$1.68T",
@@ -531,34 +534,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+          "headline": "Surprise! The 2027 SUV of the Year Is Electric -- and It's Not a Tesla",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=4b759e55677ff730eb6bf9ae605eb5e210f937be5f3583b14738916731debc6c"
+          "url": "https://finnhub.io/api/news?id=ce7d8940bc37ab0460c7fd9ef18ef08ab03e87e1e54b5f1e5a145057e126b640"
         },
         {
-          "headline": "Tesla (TSLA) Faces Chip Venture Delays As Fremont Racism Case Adds Fresh Risk",
-          "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=95111a0e04574e864ed77bd4c4a70541fc3d282c44dfcb70dbfc41ebfce73d30"
-        },
-        {
-          "headline": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium",
-          "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=786beb9018d8b1bfff937a999946ac926783d9e691465966a95c3a57a6c5c2cb"
-        },
-        {
-          "headline": "Automakers are axing these popular cars and SUVs for 2027",
+          "headline": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=6cff8f46079f80a0ad0c2d51e2d28b932f298a12a6dc68a198145e4144da4266"
+          "url": "https://finnhub.io/api/news?id=9d4367acb30f2a5518c97b42b205573c006e0258f4f2ce0b98e0f9ab12c679c9"
         },
         {
-          "headline": "Elon Musk makes staggering prediction AI investors should hear",
+          "headline": "How Much Should One Number Worry Tesla Stock Holders?",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=bac383155f94f479327195ce093e8312da15b5da399a3ede936e30826b3525db"
+          "url": "https://finnhub.io/api/news?id=d1faa609e83a61eb6ef179cb0eed1105f1f8ff68d9312b2ca7048e83f18f6349"
+        },
+        {
+          "headline": "Shots Fired: Jim Chanos Says Tesla’s FSD Is “Still at Level 2” After 12 Years",
+          "source": "Yahoo",
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=3daec3da63fff565dc34ff966dcbd24fb15273a878b4c324d7c00d626e54591a"
+        },
+        {
+          "headline": "Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger",
+          "source": "Yahoo",
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=07d7ed95560c33b2fd4302424f18848b5a8cd5b7927efe1047317b0e80b3eeb2"
         }
       ],
       "earnings": [
