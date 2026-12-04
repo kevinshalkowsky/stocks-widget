@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-04T08:46:55.587Z",
+  "updatedAt": "2026-12-04T14:44:05.967Z",
   "indexes": {
     "^GSPC": {
       "symbol": "^GSPC",
       "type": "index",
       "name": "S&P 500",
-      "asOf": "2026-12-03T21:00:00.000Z",
-      "price": 7405.98,
-      "change": 4.72,
-      "changePercent": 0.0638,
-      "high": 7421.78,
-      "low": 7345.47,
-      "open": 7356.759765625,
-      "prevClose": 7401.259765625,
+      "asOf": "2026-12-04T14:44:01.000Z",
+      "price": 7359.3,
+      "change": -46.68,
+      "changePercent": -0.6303,
+      "high": 7372.14,
+      "low": 7341.43,
+      "open": 7351.68994140625,
+      "prevClose": 7405.97998046875,
       "week52High": 7844.52,
       "week52Low": 6316.91,
-      "volume": "3.1B",
+      "volume": "297.8M",
       "sparklineData": [
         7688.6201171875,
         7353.72998046875,
@@ -37,7 +37,8 @@
         7344.72998046875,
         7404.2001953125,
         7401.259765625,
-        7405.97998046875
+        7405.97998046875,
+        7359.2998046875
       ],
       "sector": "",
       "marketCap": "",
@@ -58,17 +59,17 @@
       "symbol": "^DJI",
       "type": "index",
       "name": "Dow Jones",
-      "asOf": "2026-12-03T21:39:20.000Z",
-      "price": 51156.87,
-      "change": -100.45,
-      "changePercent": -0.196,
-      "high": 51245.97,
-      "low": 50736.04,
-      "open": 50853.1015625,
-      "prevClose": 51257.3203125,
+      "asOf": "2026-12-04T14:44:02.000Z",
+      "price": 51323.41,
+      "change": 166.54,
+      "changePercent": 0.3255,
+      "high": 51372.54,
+      "low": 51143.43,
+      "open": 51143.4296875,
+      "prevClose": 51156.87109375,
       "week52High": 54744.33,
       "week52Low": 45057.28,
-      "volume": "586.0M",
+      "volume": "98.9M",
       "sparklineData": [
         53356.12109375,
         51523.05859375,
@@ -90,7 +91,8 @@
         50823.73046875,
         50935.328125,
         51257.3203125,
-        51156.87109375
+        51156.87109375,
+        51323.41015625
       ],
       "sector": "",
       "marketCap": "",
@@ -111,17 +113,17 @@
       "symbol": "^IXIC",
       "type": "index",
       "name": "Nasdaq",
-      "asOf": "2026-12-03T22:15:59.000Z",
-      "price": 24773.02,
-      "change": 84.01,
-      "changePercent": 0.3403,
-      "high": 24865.426,
-      "low": 24506.615,
-      "open": 24566.869140625,
-      "prevClose": 24689.009765625,
+      "asOf": "2026-12-04T14:43:57.000Z",
+      "price": 24434.078,
+      "change": -338.94,
+      "changePercent": -1.3682,
+      "high": 24531.217,
+      "low": 24374.426,
+      "open": 24379.662109375,
+      "prevClose": 24773.01953125,
       "week52High": 27722.75,
       "week52Low": 20690.25,
-      "volume": "10.0B",
+      "volume": "1.6B",
       "sparklineData": [
         25736.509765625,
         24315,
@@ -143,7 +145,8 @@
         24479.2109375,
         24800.05078125,
         24689.009765625,
-        24773.01953125
+        24773.01953125,
+        24434.078125
       ],
       "sector": "",
       "marketCap": "",
@@ -165,13 +168,13 @@
     "AAPL": {
       "symbol": "AAPL",
       "type": "stock",
-      "price": 346.85,
-      "change": -4.1,
-      "changePercent": -1.1683,
-      "high": 349.485,
-      "low": 343.72,
-      "open": 349.485,
-      "prevClose": 350.95,
+      "price": 350.62,
+      "change": 3.77,
+      "changePercent": 1.0869,
+      "high": 350.9199,
+      "low": 348.1,
+      "open": 348.32,
+      "prevClose": 346.85,
       "name": "Apple Inc.",
       "sector": "Technology",
       "marketCap": "$5.04T",
@@ -187,34 +190,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
+          "headline": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=ed4be062ecd005c767fa317fbdbd48f4a17fc52d8da822751d01de86b52ac14f"
+        },
+        {
+          "headline": "General Electric (GE) Stock Is Facing A Michael Burry Short Bet",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=8d4ac02ff54da925c81064794e41abef71959703de31f29f85b951e23d3c498a"
+        },
+        {
+          "headline": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=a9ed9d46285dbbfa9daf0293b613bbd8d99768366ff0564503ad10a1c28428ba"
+        },
+        {
+          "headline": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=d5d8747015b8df063c3f187e7dcf642ec9a3d39f0a6d249d10c876fc48d27f15"
+        },
+        {
+          "headline": "Own Apple Stock? What Should You Be Watching Now?",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=8d7cca1a8b38e864441db92287329b051c085768de64d019e2fdde341316114c"
-        },
-        {
-          "headline": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
-          "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=f7990eb3177c82b2073302243dc6d73dd0a82e370c16a04c81cc369096952539"
-        },
-        {
-          "headline": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
-          "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400"
-        },
-        {
-          "headline": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
-          "source": "Yahoo",
-          "timeAgo": "6h ago",
-          "url": "https://finnhub.io/api/news?id=9784239d9187545ef7d4ff07245a066f984a9e92537e5aaa5a2dfaf886967d7a"
-        },
-        {
-          "headline": "The NSA Just Issued the Most Dire Warning of This Year. 2 Cybersecurity Stocks Poised to Profit From the Panic.",
-          "source": "Yahoo",
-          "timeAgo": "6h ago",
-          "url": "https://finnhub.io/api/news?id=81f3842a09ce62e5dd38d71b3cda25391271b87cbc014ed7df4d6b063731b06d"
+          "url": "https://finnhub.io/api/news?id=7dd2c9f98d84dba1e9e5a1e88efd08b698a098c0bac6ac6e40efd7d179c20eca"
         }
       ],
       "earnings": [
@@ -251,13 +254,13 @@
     "GOOGL": {
       "symbol": "GOOGL",
       "type": "stock",
-      "price": 291.71,
-      "change": 0.08,
-      "changePercent": 0.0274,
-      "high": 292.15,
-      "low": 288.772,
-      "open": 289.91,
-      "prevClose": 291.63,
+      "price": 292.24,
+      "change": 0.53,
+      "changePercent": 0.1817,
+      "high": 294.42,
+      "low": 287.085,
+      "open": 287.085,
+      "prevClose": 291.71,
       "name": "Alphabet Inc.",
       "sector": "Media",
       "marketCap": "$3.59T",
@@ -273,34 +276,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
+          "headline": "Trade Desk jumps 8% as YouTube considers opening ad inventory to third parties",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=170e044f725af7aedd52f66c82351565a6d276fdb7d55bb10ea5a802b190c63e"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=2b47555611c24fbf7bcb3bd022ecc65654deab91f521adec0600144e8a25af3e"
         },
         {
-          "headline": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+          "headline": "Alphabet Stock Is 29% Off Its High as Waymo Eyes a $140 Billion Valuation",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=76986edb6df0a7566f651d4338397015f9ae0fd4d4be8f29e69e9273caa45bee"
         },
         {
-          "headline": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+          "headline": "Prediction: DTE Energy Stock Could Deliver a Surprise Over the Next Year",
           "source": "Yahoo",
-          "timeAgo": "4h ago",
-          "url": "https://finnhub.io/api/news?id=85db0d716438e7aaf45474a0f19ac5129bc80b969ea092091f489336f9795611"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=573ee81e30b1a6cecd44aba4d1e7cc1e5d1bef230404739ba352011939106876"
         },
         {
-          "headline": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A ‘Real Moment For IBM’",
+          "headline": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
           "source": "Yahoo",
-          "timeAgo": "5h ago",
-          "url": "https://finnhub.io/api/news?id=75a3c9678c0639a99340db30b6c6d9a7a047788897092d046fd8e7b43677f862"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=ed4be062ecd005c767fa317fbdbd48f4a17fc52d8da822751d01de86b52ac14f"
         },
         {
-          "headline": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+          "headline": "What Changed In Alphabet's Story?",
           "source": "Yahoo",
-          "timeAgo": "6h ago",
-          "url": "https://finnhub.io/api/news?id=46ac2e39ab63db87f9145790ac10bcebcdd95c216082ba656999078018a5b4e8"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=576b4588b730dd07cedcc21a963b6c3d0bd443ffd2776c74851cb9002920e5fb"
         }
       ],
       "earnings": [
@@ -337,13 +340,13 @@
     "MSFT": {
       "symbol": "MSFT",
       "type": "stock",
-      "price": 467.11,
-      "change": -9.43,
-      "changePercent": -1.9788,
-      "high": 470.31,
-      "low": 465.51,
-      "open": 470.31,
-      "prevClose": 476.54,
+      "price": 456.08,
+      "change": -11.03,
+      "changePercent": -2.3613,
+      "high": 459.16,
+      "low": 453.2,
+      "open": 458.63,
+      "prevClose": 467.11,
       "name": "Microsoft Corporation",
       "sector": "Technology",
       "marketCap": "$3.47T",
@@ -359,34 +362,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Bytes Technology Group (LSE:BYIT) Stock Looks Discounted Despite Its 24% One Year Run",
+          "headline": "Snowflake at $284: Exit Into $320 Resistance, Cut Losses Below $265",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=dc0e26dcda9cab0a99f79c3ab7dd01b697eaec1e42057d6413bded0d07529d5f"
+          "timeAgo": "58m ago",
+          "url": "https://finnhub.io/api/news?id=7a76ebe2a0715711a4651e0707e2b1b61fa201a7389291e5cc687e6b1d024c55"
         },
         {
-          "headline": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+          "headline": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=97dcba2049f25eb1452869d0c785e6d843403619178e1f3b543d8d226b93ba7f"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=ed4be062ecd005c767fa317fbdbd48f4a17fc52d8da822751d01de86b52ac14f"
         },
         {
-          "headline": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+          "headline": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=a9ed9d46285dbbfa9daf0293b613bbd8d99768366ff0564503ad10a1c28428ba"
         },
         {
-          "headline": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+          "headline": "martinwolf Advises Work 365 in Sale to Aries Global",
           "source": "Yahoo",
-          "timeAgo": "4h ago",
-          "url": "https://finnhub.io/api/news?id=85db0d716438e7aaf45474a0f19ac5129bc80b969ea092091f489336f9795611"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=b234f7e1b1e4b1eb3b0955c23d98c6e12eab684a82f639d6f626552301390841"
         },
         {
-          "headline": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+          "headline": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
           "source": "Yahoo",
-          "timeAgo": "6h ago",
-          "url": "https://finnhub.io/api/news?id=46ac2e39ab63db87f9145790ac10bcebcdd95c216082ba656999078018a5b4e8"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=93c49a280611198fd9e34f778f76ab085fce13813adf785c70edbc25f07d4c25"
         }
       ],
       "earnings": [
@@ -423,13 +426,13 @@
     "AMZN": {
       "symbol": "AMZN",
       "type": "stock",
-      "price": 258.78,
-      "change": -3.69,
-      "changePercent": -1.4059,
-      "high": 260.96,
-      "low": 255.176,
-      "open": 258.13,
-      "prevClose": 262.47,
+      "price": 257.34,
+      "change": -1.44,
+      "changePercent": -0.5565,
+      "high": 259.43,
+      "low": 255.11,
+      "open": 255.235,
+      "prevClose": 258.78,
       "name": "Amazon.com Inc",
       "sector": "Retail",
       "marketCap": "$2.80T",
@@ -445,34 +448,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+          "headline": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=42b277df7612ced2ae7aab5f87b80ceee91b0142d59a12e13d02afed14d91139"
+          "url": "https://finnhub.io/api/news?id=ed4be062ecd005c767fa317fbdbd48f4a17fc52d8da822751d01de86b52ac14f"
         },
         {
-          "headline": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+          "headline": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=97dcba2049f25eb1452869d0c785e6d843403619178e1f3b543d8d226b93ba7f"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=a9ed9d46285dbbfa9daf0293b613bbd8d99768366ff0564503ad10a1c28428ba"
         },
         {
-          "headline": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+          "headline": "She Moved Her Prescriptions to Amazon at 70 for Three-Hour Delivery and Pays $13,200 a Year in Cash for One Heart Drug. Amazon Won’t Rebill Her Plan. Her Medicare Card Caps It at $2,400",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=22e1de09abeda0847bbf112cc431a100a82a8f388a0d64e5050545473f894127"
         },
         {
-          "headline": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+          "headline": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
           "source": "Yahoo",
-          "timeAgo": "4h ago",
-          "url": "https://finnhub.io/api/news?id=85db0d716438e7aaf45474a0f19ac5129bc80b969ea092091f489336f9795611"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=93c49a280611198fd9e34f778f76ab085fce13813adf785c70edbc25f07d4c25"
         },
         {
-          "headline": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
+          "headline": "UPS Pays More Than 3 Times FedEx’s Dividend Yield, but There’s a Trade-Off",
           "source": "Yahoo",
-          "timeAgo": "5h ago",
-          "url": "https://finnhub.io/api/news?id=8ac72acd408066c17b2568849b9fb09b32e9a89420d63fad9d9121e7ff220709"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=8587d01d4d16bf3a058bb829a43dc49eb72e5b199b05eff9203b44fa69716d7f"
         }
       ],
       "earnings": [
@@ -509,13 +512,13 @@
     "TSLA": {
       "symbol": "TSLA",
       "type": "stock",
-      "price": 424.76,
-      "change": 0.17,
-      "changePercent": 0.04,
-      "high": 430.495,
-      "low": 418.08,
-      "open": 420.065,
-      "prevClose": 424.59,
+      "price": 419.5,
+      "change": -5.26,
+      "changePercent": -1.2383,
+      "high": 424.57,
+      "low": 417.2125,
+      "open": 417.2125,
+      "prevClose": 424.76,
       "name": "Tesla Inc",
       "sector": "Automobiles",
       "marketCap": "$1.68T",
@@ -531,34 +534,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
+          "headline": "Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Gap",
+          "source": "Yahoo",
+          "timeAgo": "55m ago",
+          "url": "https://finnhub.io/api/news?id=70288514229eff8c5ab69d320c081e3a92a09cd128288cee63593afb8688585b"
+        },
+        {
+          "headline": "Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and what kids should study",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=0fe3c24f379675b2908ad718d3af1689f2622cf83add50043cf5a644d4f81797"
+        },
+        {
+          "headline": "Should One Number Scare You About Tesla Stock?",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=6bd95c33cf2eb7eaa5081861f95c533cd250594b70e89bccb219f6619cf8e5fa"
+        },
+        {
+          "headline": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is.",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=8b07a8523221a2b9bebfd72daaa4f3a2bdc8c59508d30f4d1949f389d20c4e5d"
+        },
+        {
+          "headline": "OpenAI Hits a Raw Nerve for the Stock Market",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=1215d8ec74441edf2f94e1a296afa0c0a1c08abb41f0a6cd2c07d267e7bf229c"
-        },
-        {
-          "headline": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
-          "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=102ccb8df7f1eb6346159ab59ea4a5db0aebe1f3cb3b45981728b28225279910"
-        },
-        {
-          "headline": "SpaceX is at the center of Wall Street's wildest deal talk",
-          "source": "Yahoo",
-          "timeAgo": "4h ago",
-          "url": "https://finnhub.io/api/news?id=9a8e39b76938518e3a38c5e8a6c44c3284fe75467194c2945f2b7af67dea2464"
-        },
-        {
-          "headline": "Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point",
-          "source": "Yahoo",
-          "timeAgo": "4h ago",
-          "url": "https://finnhub.io/api/news?id=68eebffb2c420c04329967e253a0f4a5589f2b69d1e0da0476481f35288bed63"
-        },
-        {
-          "headline": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto Punters Aren’t Convinced",
-          "source": "Yahoo",
-          "timeAgo": "5h ago",
-          "url": "https://finnhub.io/api/news?id=b1ba6b26b21a521738243b51f6e455b5bd6d0810b983dc015bdd352535306fcb"
+          "url": "https://finnhub.io/api/news?id=9aa37ebeda2fddcd2e8ccac79b9e28996d133ab0f2af3a78b55bb4a5c2079fe7"
         }
       ],
       "earnings": [
