@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-15T12:38:22.996Z",
+  "updatedAt": "2026-12-16T06:23:23.656Z",
   "indexes": {
     "^GSPC": {
       "symbol": "^GSPC",
       "type": "index",
       "name": "S&P 500",
-      "asOf": "2026-12-14T21:53:31.000Z",
-      "price": 6984.58,
-      "change": -81.59,
-      "changePercent": -1.1547,
-      "high": 7126.6,
-      "low": 6983.69,
-      "open": 7081.4599609375,
+      "asOf": "2026-12-15T21:34:59.000Z",
+      "price": 6893.46,
+      "change": -172.71,
+      "changePercent": -2.4442,
+      "high": 7025.14,
+      "low": 6893.32,
+      "open": 7019.080078125,
       "prevClose": 7066.169921875,
       "week52High": 7844.52,
       "week52Low": 6316.91,
-      "volume": "3.4B",
+      "volume": "3.5B",
       "sparklineData": [
         7416.58984375,
         7340.52978515625,
@@ -57,17 +57,17 @@
       "symbol": "^DJI",
       "type": "index",
       "name": "Dow Jones",
-      "asOf": "2026-12-14T21:53:36.000Z",
-      "price": 48499.55,
-      "change": -494.33,
-      "changePercent": -1.009,
-      "high": 49144.18,
-      "low": 48495.06,
-      "open": 49018.9609375,
+      "asOf": "2026-12-15T21:35:06.000Z",
+      "price": 47713.51,
+      "change": -1280.37,
+      "changePercent": -2.6133,
+      "high": 48714.05,
+      "low": 47706.92,
+      "open": 48584.19921875,
       "prevClose": 48993.87890625,
       "week52High": 54744.33,
       "week52Low": 45057.28,
-      "volume": "575.2M",
+      "volume": "648.7M",
       "sparklineData": [
         51608.171875,
         50759.421875,
@@ -109,17 +109,17 @@
       "symbol": "^IXIC",
       "type": "index",
       "name": "Nasdaq",
-      "asOf": "2026-12-14T22:15:59.000Z",
-      "price": 23308.75,
-      "change": -279.21,
-      "changePercent": -1.1837,
-      "high": 23914.219,
-      "low": 23305.498,
-      "open": 23623.19921875,
+      "asOf": "2026-12-15T22:15:59.000Z",
+      "price": 23106.428,
+      "change": -481.53,
+      "changePercent": -2.0414,
+      "high": 23543.523,
+      "low": 23104.197,
+      "open": 23525.234375,
       "prevClose": 23587.9609375,
       "week52High": 27722.75,
       "week52Low": 20690.25,
-      "volume": "7.6B",
+      "volume": "8.7B",
       "sparklineData": [
         24509.759765625,
         24328.380859375,
@@ -162,56 +162,56 @@
     "AAPL": {
       "symbol": "AAPL",
       "type": "stock",
-      "price": 332.67,
-      "change": -5.98,
-      "changePercent": -1.7658,
-      "high": 340.46,
-      "low": 331.28,
-      "open": 339.725,
-      "prevClose": 338.65,
+      "price": 327.68,
+      "change": -4.99,
+      "changePercent": -1.5,
+      "high": 333.38,
+      "low": 327.63,
+      "open": 332.21,
+      "prevClose": 332.67,
       "name": "Apple Inc.",
       "sector": "Technology",
-      "marketCap": "$4.83T",
+      "marketCap": "$4.76T",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AAPL.png",
       "week52High": 360.83,
       "week52Low": 243.42,
-      "beta": 1.0965028,
-      "peRatio": 36.6518,
+      "beta": 1.0997512,
+      "peRatio": 36.1856,
       "eps": 8.9791,
       "dividendYield": "0.51%",
-      "volume": "38.1M",
-      "avgVolume": "42.3M",
+      "volume": "36.5M",
+      "avgVolume": "42.4M",
       "sparklineData": [],
       "news": [
         {
-          "headline": "Stock Futures Rise After the S&P 500 Slides Back Into a Correction",
+          "headline": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
           "source": "Yahoo",
-          "timeAgo": "31m ago",
-          "url": "https://finnhub.io/api/news?id=5c4185f9a1cecc4922a8660a32681c10e878dca1f2969908cb48450477706d07"
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=b39d1d33d1b83bdbc8adcbe270388896617f49c92636b6a1c0e0b592eda77544"
         },
         {
-          "headline": "Apple begins Mac mini final assembly in Houston",
+          "headline": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
           "source": "Yahoo",
-          "timeAgo": "38m ago",
-          "url": "https://finnhub.io/api/news?id=e5d41f27bfd222f88ca685a4a7950c6aa246353c31d07abbc487cf62dfad3784"
+          "timeAgo": "5h ago",
+          "url": "https://finnhub.io/api/news?id=008056fa1580aefeb4ee29c9d628f6d0d28e7d763a8a5724aa0559abc937e96e"
         },
         {
-          "headline": "Meta's $299 Muse Charm Is a Bet Against Apple's App Store",
-          "source": "Yahoo",
-          "timeAgo": "48m ago",
-          "url": "https://finnhub.io/api/news?id=932cdaa34c05d416bcd0c0ae7209facbebcb1df1a954d5c205deebb5c9a6f3fd"
+          "headline": "Apple: A Closer Look At Its Growth Equation And Margin Pressures",
+          "source": "SeekingAlpha",
+          "timeAgo": "6h ago",
+          "url": "https://finnhub.io/api/news?id=c2dd5c48e145379871fe8fac968528357e9206533025f6562b6a2db8348affa2"
         },
         {
-          "headline": "What Does Seagate Stock Offer That Apple Does Not?",
+          "headline": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
           "source": "Yahoo",
-          "timeAgo": "56m ago",
-          "url": "https://finnhub.io/api/news?id=0d54c7f35f9f2c71f3871f47a70348589ac8a1f2be9f79c39e67a77ea2753757"
+          "timeAgo": "7h ago",
+          "url": "https://finnhub.io/api/news?id=898cab59e8e0f5dcb5fa5063638e0236c722b3efe8feab74e3aa4a700faa21f3"
         },
         {
-          "headline": "Citi Revamps Apple Stock Price Target For 2027",
+          "headline": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=269145d9bee8aa0abf6b3fd4c6ea2b8641710c67797f4d272ea9a2c0218ae239"
+          "timeAgo": "8h ago",
+          "url": "https://finnhub.io/api/news?id=af0332fdbcb1886fa3848fde76d3e8037fabe9afefa6b4f97193d7be75894a99"
         }
       ],
       "earnings": [
@@ -248,56 +248,56 @@
     "GOOGL": {
       "symbol": "GOOGL",
       "type": "stock",
-      "price": 266.59,
-      "change": -2.26,
-      "changePercent": -0.8406,
-      "high": 275.28,
-      "low": 266.57,
-      "open": 270,
-      "prevClose": 268.85,
+      "price": 262.57,
+      "change": -4.02,
+      "changePercent": -1.5079,
+      "high": 270.32,
+      "low": 262.23,
+      "open": 268.84,
+      "prevClose": 266.59,
       "name": "Alphabet Inc.",
       "sector": "Media",
-      "marketCap": "$3.28T",
+      "marketCap": "$3.23T",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/GOOG.png",
       "week52High": 408.61,
       "week52Low": 262.07,
-      "beta": 1.2323273,
-      "peRatio": 25.0456,
+      "beta": 1.2342274,
+      "peRatio": 24.6461,
       "eps": 10.807,
       "dividendYield": "",
-      "volume": "37.4M",
-      "avgVolume": "30.8M",
+      "volume": "33.7M",
+      "avgVolume": "30.9M",
       "sparklineData": [],
       "news": [
         {
-          "headline": "Oracle Stock Jumps After Earnings Beat as Cloud Revenue Explodes 80%",
+          "headline": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=6250e560b19c4075c0c270c85d4483d352174df7dcd3c79305a171d7a40b5b83"
+          "timeAgo": "43m ago",
+          "url": "https://finnhub.io/api/news?id=36afbd1c273efc8bdde7ec3463171e4bf442b03b8c47d6b81b803e0ab47ea539"
         },
         {
-          "headline": "Google Is Pursuing Memory Deals “Into 2035,” per an Investor Post. Micron’s 2031 Contracts May Not Be the Longest",
+          "headline": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=57c00ba6d678eb469a73ca1ca03432c26b1f57c8e6209b409d12b0b39706d6a2"
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=c0339539c1a24db93073172e888cb617a8fd2b4b91a433fa4b61e01c9beda79c"
         },
         {
-          "headline": "Amazon, Google unlikely to dump Anthropic stock despite massive lockup expiration",
+          "headline": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=fc2769348624f8ebf731215436cdc9efdc50583bd44b0ea269dabf9f64f985f8"
+          "timeAgo": "5h ago",
+          "url": "https://finnhub.io/api/news?id=b6510e1556824bcf7a8d0b6ba778627bb5a733846f8d424a10197b654d303cb5"
         },
         {
-          "headline": "Oracle (ORCL) Beats On AI Cloud As The Valuation Debate Gets Harder",
+          "headline": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=151466be0aae729352a906cb9676ad5fee211291226c7fd4b748d60b72b0cdd8"
+          "timeAgo": "6h ago",
+          "url": "https://finnhub.io/api/news?id=267f2dbb41a625f3b2aad1c333ff4c4937b16b67228915b289fe7ee16d30fa95"
         },
         {
-          "headline": "Oracle's AI boom comes with a $24.4 billion cash flow nightmare",
+          "headline": "Kitchen Remodeler in Austin, Together Design & Build, Achieves a Five-Star Google Rating, Reinforcing Its Reputation Among Austin Homeowners",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=91bf03f561b8ef3af855d8c9a87c7049cc6e2fcb69387c7252b16df078dfd554"
+          "timeAgo": "6h ago",
+          "url": "https://finnhub.io/api/news?id=62518f4d8d7f7f25c8a382e67419374f305743d1b1a8133fc5de2c65dc50480d"
         }
       ],
       "earnings": [
@@ -334,56 +334,56 @@
     "MSFT": {
       "symbol": "MSFT",
       "type": "stock",
-      "price": 428.19,
-      "change": -11.72,
-      "changePercent": -2.6642,
-      "high": 443.05,
-      "low": 427.95,
-      "open": 441,
-      "prevClose": 439.91,
+      "price": 422.28,
+      "change": -5.91,
+      "changePercent": -1.3802,
+      "high": 436.3,
+      "low": 421.42,
+      "open": 434.045,
+      "prevClose": 428.19,
       "name": "Microsoft Corporation",
       "sector": "Technology",
-      "marketCap": "$3.18T",
+      "marketCap": "$3.14T",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MSFT.png",
       "week52High": 559.15,
       "week52Low": 349.2,
-      "beta": 1.0878227,
-      "peRatio": 24.4253,
+      "beta": 1.0991226,
+      "peRatio": 23.7745,
       "eps": 17.9457,
       "dividendYield": "0.79%",
-      "volume": "27.5M",
-      "avgVolume": "24.4M",
+      "volume": "26.1M",
+      "avgVolume": "24.3M",
       "sparklineData": [],
       "news": [
         {
-          "headline": "Jim Cramer: OpenAI’s Astra Is “Hurting ANT.” Anthropic’s Lockup Couldn’t Come at a Worse Time",
+          "headline": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
           "source": "Yahoo",
-          "timeAgo": "59m ago",
-          "url": "https://finnhub.io/api/news?id=67ed1a939299b4c136166656cb7478773b36dd8c84a679f86edd8beafd60878e"
+          "timeAgo": "43m ago",
+          "url": "https://finnhub.io/api/news?id=36afbd1c273efc8bdde7ec3463171e4bf442b03b8c47d6b81b803e0ab47ea539"
         },
         {
-          "headline": "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn’t Diversify. You Doubled Down.",
+          "headline": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=4dfb207708ca574bee9c763c0239059b0d68ddc81ce032a1d4725c44d5e9f73e"
+          "timeAgo": "5h ago",
+          "url": "https://finnhub.io/api/news?id=4421949535dd6d8408a6671fc7ac0a27ff5d04b6bb2a105d8b8ca12276d7ad4e"
         },
         {
-          "headline": "Microsoft (NASDAQ:MSFT) Dividend Quality Beats Headline Yield for Dividend Investors",
-          "source": "ChartMill",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=495a63690d44390f9f3ac055a6dfadd92b7f1d8ebf30d148365216d1a5668236"
+          "headline": "3 AI Stocks With Revenue Growth Up To 35%",
+          "source": "Yahoo",
+          "timeAgo": "6h ago",
+          "url": "https://finnhub.io/api/news?id=f7586d3bc3150df6e2c8a21f561899fbcc63f0d99be45ceecd5940fcea3fd475"
         },
         {
-          "headline": "Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck",
+          "headline": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=6ad3164dba846c9f21a0a30f50a8a2ccbe3c59108bfb5e3f54e6c46bb76a4fb0"
+          "timeAgo": "7h ago",
+          "url": "https://finnhub.io/api/news?id=898cab59e8e0f5dcb5fa5063638e0236c722b3efe8feab74e3aa4a700faa21f3"
         },
         {
-          "headline": "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.",
+          "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=2ed50b7717b2aaad6b325cf48de0c6867654121c4dce1104f016bdcec7b3f47e"
+          "timeAgo": "7h ago",
+          "url": "https://finnhub.io/api/news?id=f85b0cf8c08f211aec9d1621cbce966cda6877b3846c930c73f2c23db41141ae"
         }
       ],
       "earnings": [
@@ -420,56 +420,56 @@
     "AMZN": {
       "symbol": "AMZN",
       "type": "stock",
-      "price": 253.28,
-      "change": 0.89,
-      "changePercent": 0.3526,
-      "high": 256.49,
-      "low": 250.69,
-      "open": 253.02,
-      "prevClose": 252.39,
+      "price": 250.87,
+      "change": -2.41,
+      "changePercent": -0.9515,
+      "high": 259.52,
+      "low": 250.82,
+      "open": 257.91,
+      "prevClose": 253.28,
       "name": "Amazon.com Inc",
       "sector": "Retail",
-      "marketCap": "$2.74T",
+      "marketCap": "$2.71T",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AMZN.png",
       "week52High": 287.2,
       "week52Low": 196,
-      "beta": 1.4819096,
-      "peRatio": 35.1375,
+      "beta": 1.4699192,
+      "peRatio": 35.2613,
       "eps": 7.1737,
       "dividendYield": "",
-      "volume": "39.3M",
-      "avgVolume": "39.6M",
+      "volume": "38.6M",
+      "avgVolume": "39.7M",
       "sparklineData": [],
       "news": [
         {
-          "headline": "Santander and Amazon launch instalment payments in Ireland",
+          "headline": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
           "source": "Yahoo",
-          "timeAgo": "40m ago",
-          "url": "https://finnhub.io/api/news?id=724ec165f8251059bf5487bd28d092ae6028bc75f1bfcc921034c4f2e62af328"
+          "timeAgo": "43m ago",
+          "url": "https://finnhub.io/api/news?id=36afbd1c273efc8bdde7ec3463171e4bf442b03b8c47d6b81b803e0ab47ea539"
         },
         {
-          "headline": "Jim Cramer: OpenAI’s Astra Is “Hurting ANT.” Anthropic’s Lockup Couldn’t Come at a Worse Time",
+          "headline": "Amazon & Meta shares could rise before their free cash flow rebounds",
           "source": "Yahoo",
-          "timeAgo": "59m ago",
-          "url": "https://finnhub.io/api/news?id=67ed1a939299b4c136166656cb7478773b36dd8c84a679f86edd8beafd60878e"
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=3db15a1cdfa420f5427b115d94184097a8c8f18f0c1bc1c8366a0ab462691c40"
         },
         {
-          "headline": "Nvidia Gives Amazon 364 Days to Pay for AI Chips in Stunning Deal",
+          "headline": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=969568a4d5091bdb36975a30b1396f035ffa59d62918bd1c75922d070daa9e2b"
+          "timeAgo": "6h ago",
+          "url": "https://finnhub.io/api/news?id=4e50a3854525852f785e688267481debdd14758c34f2f428e50ac2e0b53159c5"
         },
         {
-          "headline": "Amazon, Google unlikely to dump Anthropic stock despite massive lockup expiration",
+          "headline": "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=fc2769348624f8ebf731215436cdc9efdc50583bd44b0ea269dabf9f64f985f8"
+          "timeAgo": "7h ago",
+          "url": "https://finnhub.io/api/news?id=87b8027e03365d78f18e6512904507390ff67876f28cecc85a9dfa4f0d6f629e"
         },
         {
-          "headline": "Nvidia Extends AI Chip Payment Terms for Amazon and Meta, Financial Times Reports",
+          "headline": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=7f0c9c6f66b6e131e0df979870d4e38d580279b24c8121049268f4efaa684c5c"
+          "timeAgo": "7h ago",
+          "url": "https://finnhub.io/api/news?id=f58012afa50795561771776c59df5e309cfe5acb772ff82deea8b9d8ec94f9b7"
         }
       ],
       "earnings": [
@@ -506,56 +506,56 @@
     "TSLA": {
       "symbol": "TSLA",
       "type": "stock",
-      "price": 362.57,
-      "change": 13.4,
-      "changePercent": 3.8377,
-      "high": 370.58,
-      "low": 349.0303,
-      "open": 357.1,
-      "prevClose": 349.17,
+      "price": 366.18,
+      "change": 3.61,
+      "changePercent": 0.9957,
+      "high": 379.02,
+      "low": 365.65,
+      "open": 375.69,
+      "prevClose": 362.57,
       "name": "Tesla Inc",
       "sector": "Automobiles",
-      "marketCap": "$1.43T",
+      "marketCap": "$1.45T",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/TSLA.png",
       "week52High": 498.83,
       "week52Low": 297.38,
-      "beta": 1.7757201,
-      "peRatio": 363.7808,
+      "beta": 1.7591879,
+      "peRatio": 377.7416,
       "eps": 1.0754,
       "dividendYield": "",
-      "volume": "38.2M",
-      "avgVolume": "36.7M",
+      "volume": "37.7M",
+      "avgVolume": "36.9M",
       "sparklineData": [],
       "news": [
         {
-          "headline": "Latest News In Energy Transition - Southeast Asia's Solar Surge Offers Opportunities for Europe",
+          "headline": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=6e1029dc73c1d886667dc33aa40fe4006b56bd84889218cd14d974b86311d3a1"
+          "timeAgo": "5h ago",
+          "url": "https://finnhub.io/api/news?id=a6c09a31cbab22927a7bf1f22a95888f4c5a6e47bbd20ac1d0ab086bed538595"
         },
         {
-          "headline": "Tesla Gains EU Member State Backing for Wider Rollout of Assisted Driving Technology",
+          "headline": "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=2cb9917c6c4d69641298d734ad8247c7377a4bd55ef1d1553620ea6f0cfc5d8c"
+          "timeAgo": "7h ago",
+          "url": "https://finnhub.io/api/news?id=f6ed9b2ddc2a3f3cee005a64d948e1b8bfc1194da50ee54418f5cd7cb74eced2"
         },
         {
-          "headline": "Urban Transit Riders Are “Not Likely CyberCab Customers,” Warns Jim Chanos. Tesla’s Valuation Needs Them Anyway",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=d094407d3287da78a61e06913b49838942c463f859cbe4d2a544bce3f1b3af41"
-        },
-        {
-          "headline": "Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside",
-          "source": "Yahoo",
-          "timeAgo": "6h ago",
-          "url": "https://finnhub.io/api/news?id=d98f99a48d355a26ecc22b8310e2231ff29cadae4c5312b4d73289206c75ab49"
-        },
-        {
-          "headline": "Elon Musk loves Reality View, but the feature he promised is late",
+          "headline": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
           "source": "Yahoo",
           "timeAgo": "8h ago",
-          "url": "https://finnhub.io/api/news?id=38ad47eced23cff71ae88c6773420b4de657bcb3f429e92c79492addc72a524e"
+          "url": "https://finnhub.io/api/news?id=5d93d7ff995df76193a9330b3b3550861b2d484217de65cbd9be6bc2d34c841f"
+        },
+        {
+          "headline": "Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
+          "source": "Yahoo",
+          "timeAgo": "9h ago",
+          "url": "https://finnhub.io/api/news?id=f15ad81caeb7669475137fc035ab7a26a960e0aa69b960814f35b17dc9360bfb"
+        },
+        {
+          "headline": "Carl Icahn Is His Own Company’s Worst Enemy in Moody’s Downgrade",
+          "source": "Yahoo",
+          "timeAgo": "9h ago",
+          "url": "https://finnhub.io/api/news?id=a42729efaae80948a4273632618100af5d890bf51af15b91617cd2ccced4edda"
         }
       ],
       "earnings": [
