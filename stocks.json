@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-17T18:23:30.575Z",
+  "updatedAt": "2026-12-17T22:15:33.631Z",
   "indexes": {
     "^GSPC": {
       "symbol": "^GSPC",
       "type": "index",
       "name": "S&P 500",
-      "asOf": "2026-12-17T18:23:26.000Z",
-      "price": 7181.63,
-      "change": 207.55,
-      "changePercent": 2.976,
-      "high": 7183.03,
+      "asOf": "2026-12-17T22:04:54.000Z",
+      "price": 7196.6,
+      "change": 222.52,
+      "changePercent": 3.1907,
+      "high": 7198.5,
       "low": 7055.47,
       "open": 7055.47021484375,
       "prevClose": 6974.080078125,
       "week52High": 7844.52,
       "week52Low": 6316.91,
-      "volume": "1.7B",
+      "volume": "3.8B",
       "sparklineData": [
         7340.52978515625,
         7323.6298828125,
@@ -38,7 +38,7 @@
         6984.580078125,
         6893.4599609375,
         6974.080078125,
-        7181.6298828125
+        7196.60009765625
       ],
       "sector": "",
       "marketCap": "",
@@ -59,17 +59,17 @@
       "symbol": "^DJI",
       "type": "index",
       "name": "Dow Jones",
-      "asOf": "2026-12-17T18:23:26.000Z",
-      "price": 48895.03,
-      "change": 978.61,
-      "changePercent": 2.0423,
-      "high": 48916.87,
+      "asOf": "2026-12-17T22:04:58.000Z",
+      "price": 48973.79,
+      "change": 1057.37,
+      "changePercent": 2.2067,
+      "high": 48985.3,
       "low": 48154.67,
       "open": 48230.26953125,
       "prevClose": 47916.421875,
       "week52High": 54744.33,
       "week52Low": 45057.28,
-      "volume": "401.2M",
+      "volume": "806.3M",
       "sparklineData": [
         50759.421875,
         50198.171875,
@@ -92,7 +92,7 @@
         48499.55078125,
         47713.51171875,
         47916.421875,
-        48895.03125
+        48973.7890625
       ],
       "sector": "",
       "marketCap": "",
@@ -113,17 +113,17 @@
       "symbol": "^IXIC",
       "type": "index",
       "name": "Nasdaq",
-      "asOf": "2026-12-17T18:23:27.000Z",
-      "price": 24359.953,
-      "change": 911.45,
-      "changePercent": 3.887,
-      "high": 24365.348,
+      "asOf": "2026-12-17T22:15:26.000Z",
+      "price": 24420.176,
+      "change": 971.68,
+      "changePercent": 4.1439,
+      "high": 24424.713,
       "low": 23860.512,
       "open": 23881.123046875,
       "prevClose": 23448.5,
       "week52High": 27722.75,
       "week52Low": 20690.25,
-      "volume": "4.8B",
+      "volume": "8.4B",
       "sparklineData": [
         24328.380859375,
         24429.880859375,
@@ -146,7 +146,7 @@
         23308.75,
         23106.4296875,
         23448.5,
-        24359.953125
+        24420.17578125
       ],
       "sector": "",
       "marketCap": "",
@@ -168,12 +168,12 @@
     "AAPL": {
       "symbol": "AAPL",
       "type": "stock",
-      "price": 329.66,
-      "change": 3.09,
-      "changePercent": 0.9462,
+      "price": 328.73,
+      "change": 2.16,
+      "changePercent": 0.6614,
       "high": 329.9,
       "low": 324.96,
-      "open": 327.275,
+      "open": 326.05,
       "prevClose": 326.57,
       "name": "Apple Inc.",
       "sector": "Technology",
@@ -190,34 +190,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+          "headline": "Joel Greenblatt Wrote ‘The Little Book That Beats the Market.’ His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020",
+          "source": "Yahoo",
+          "timeAgo": "42m ago",
+          "url": "https://finnhub.io/api/news?id=d6145af55c407e087f0b0c7a37be28b2a8bf2de5eb0b535c11825f3134eaa719"
+        },
+        {
+          "headline": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
+          "source": "Yahoo",
+          "timeAgo": "52m ago",
+          "url": "https://finnhub.io/api/news?id=234ab9126d9f81fad095767f02828cea91b3727e18a0e75f7df6520d0ed5af42"
+        },
+        {
+          "headline": "Micron stock falls despite handily topping estimates amid high expectations",
+          "source": "Yahoo",
+          "timeAgo": "54m ago",
+          "url": "https://finnhub.io/api/news?id=26d6eb494b8b4f93c40795671160b17d078316f5251d09b8eed055ba95ef1035"
+        },
+        {
+          "headline": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=5e51337b3ad73de41e4f9d5b74653a4ca5fa11b23efeede96f8eec0756e50408"
+          "url": "https://finnhub.io/api/news?id=b7c8dfcf6e3341054f7f6ce12d3f2865a7bf6372e688aa56d54498f2c87c2f8a"
         },
         {
-          "headline": "Hennion & Walsh’s Kevin Mahn ‘Follow the Money’ Proved Accurate Theme in 2026",
+          "headline": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=69d7179f6589b896d4181c6696febb2be811d3f768e9da6f3d4300c6428281eb"
-        },
-        {
-          "headline": "Before the bell: Bitcoin bounces, but fund money keeps heading out",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=3a089da5b3a75837fdab929ad35f49585036634ea0252903cdc89ace949ff51f"
-        },
-        {
-          "headline": "Micron Earnings Prediction Market Preview: Is the Memory Boom Nearing Its Peak?",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=cf3c5edfac5f2160baaa87840d6c1048d0002d70268635f776b6ea5ca8055d8b"
-        },
-        {
-          "headline": "SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=01ce536cd30bf6c7b56aa466fc794d5383443877a607b0b4f4c9a50343ff5437"
+          "url": "https://finnhub.io/api/news?id=8d95f2815b48261ba6b25864ac0ef87334ac5051515e94335417c0843e5fe244"
         }
       ],
       "earnings": [
@@ -254,12 +254,12 @@
     "GOOGL": {
       "symbol": "GOOGL",
       "type": "stock",
-      "price": 278.51,
-      "change": 12.51,
-      "changePercent": 4.703,
-      "high": 279.13,
+      "price": 279.92,
+      "change": 13.92,
+      "changePercent": 5.2331,
+      "high": 280.85,
       "low": 270.91,
-      "open": 271.11,
+      "open": 271.09,
       "prevClose": 266,
       "name": "Alphabet Inc.",
       "sector": "Media",
@@ -276,34 +276,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Infotech Names Four Machine Learning Platforms as Champions in 2026 Emotional Footprint Report",
+          "headline": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
           "source": "Yahoo",
-          "timeAgo": "30m ago",
-          "url": "https://finnhub.io/api/news?id=60ff0618dc464e67f56f584789db25eedb1c9ef69d3888fcd5e93003f8fa1570"
+          "timeAgo": "27m ago",
+          "url": "https://finnhub.io/api/news?id=3e23dbbe2142a5827b0ae344dda7310536f5aa63662c5b01dd8bcbaaa31708e3"
         },
         {
-          "headline": "Fervo Energy Stock Soars 23% on a Government Loan of Up to $4.8 Billion",
+          "headline": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
           "source": "Yahoo",
-          "timeAgo": "39m ago",
-          "url": "https://finnhub.io/api/news?id=af37c3b0894e5a16869d001b5f17cc82784fd468e782ad362caa984758220cc8"
+          "timeAgo": "53m ago",
+          "url": "https://finnhub.io/api/news?id=5b3a763038a573f74342fd61a8087e3c429fad32b29a0ef01693ce97064afffb"
         },
         {
-          "headline": "Natural Language Understanding Market Forecast to Grow from $23.8 Billion (2024) to $72.7 Billion by 2030, Profiling OpenAI, Google, Microsoft & 45 Other Key Players",
-          "source": "Yahoo",
-          "timeAgo": "44m ago",
-          "url": "https://finnhub.io/api/news?id=1cb11fd9795d03ed742f11b421d54aced580b142ad9d534ef67e8a1dd1acabfa"
-        },
-        {
-          "headline": "Four states sue Anthropic, and they don't even want its money",
-          "source": "Yahoo",
-          "timeAgo": "48m ago",
-          "url": "https://finnhub.io/api/news?id=36c312c889e175f553016b814ce2b0f9f8952189907c499eff7d5fb47c68c2b8"
-        },
-        {
-          "headline": "Here's Why Alphabet Shares Moved Higher Today",
+          "headline": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=ede5b0d2a70322c5b013d286b46e8a3aec9484cdb357d8215625f8faa8a4ade3"
+          "url": "https://finnhub.io/api/news?id=8d95f2815b48261ba6b25864ac0ef87334ac5051515e94335417c0843e5fe244"
+        },
+        {
+          "headline": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=8966dace2acb1717abf220ee0b46b1a2b758058117a00dd4edbf7ab30d122712"
+        },
+        {
+          "headline": "What a 55-Inch Smart TV Costs a Delhi Tenant Over an 11-Month Lease in 2026, Rented, Bought, on EMI or Second-Hand, as Rentomojo Lists a 55-Inch Google TV at ₹2,080 a Month and a 32-Inch at ₹803 on an 11-Month Plan",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=feaed605cce78b88f55d00665f77fc812887b677aa0ea995c39ccf312c760007"
         }
       ],
       "earnings": [
@@ -340,12 +340,12 @@
     "MSFT": {
       "symbol": "MSFT",
       "type": "stock",
-      "price": 441.12,
-      "change": 18.83,
-      "changePercent": 4.459,
+      "price": 439.2,
+      "change": 16.91,
+      "changePercent": 4.0044,
       "high": 441.9599,
-      "low": 429.955,
-      "open": 429.955,
+      "low": 430.91,
+      "open": 431.29,
       "prevClose": 422.29,
       "name": "Microsoft Corporation",
       "sector": "Technology",
@@ -362,34 +362,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
+          "headline": "Why Microsoft could be the 'best cybersecurity company in the world'",
           "source": "Yahoo",
-          "timeAgo": "29m ago",
-          "url": "https://finnhub.io/api/news?id=7864b4b6015860c50eaede7a02673512089d9f2761514b96f169f83e5370507a"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=edf11e56ee615253aebd1d9f83cd86d26da96633c3e1ae0598cc941ed9d2b05e"
         },
         {
-          "headline": "Infotech Names Four Machine Learning Platforms as Champions in 2026 Emotional Footprint Report",
+          "headline": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
           "source": "Yahoo",
-          "timeAgo": "30m ago",
-          "url": "https://finnhub.io/api/news?id=60ff0618dc464e67f56f584789db25eedb1c9ef69d3888fcd5e93003f8fa1570"
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=63f48881ca9dc34660e46c955b65539d202947cc2748346b60239ce893418353"
         },
         {
-          "headline": "Identity Intelligence Powered by Senzing Now Available in Microsoft 365 Copilot",
+          "headline": "TD Cowen’s $450 Target Says Snowflake’s 21% Selloff Went Too Far",
           "source": "Yahoo",
-          "timeAgo": "33m ago",
-          "url": "https://finnhub.io/api/news?id=7e61e00d720dbbdcffcca0b92c904f6d90bdc76816f53fd1793df6d795404e2e"
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=962e91e460cfa55757f036b327cc5098559b9f67830cfdfe3228edee5688acba"
         },
         {
-          "headline": "Natural Language Understanding Market Forecast to Grow from $23.8 Billion (2024) to $72.7 Billion by 2030, Profiling OpenAI, Google, Microsoft & 45 Other Key Players",
+          "headline": "‘Has Got Room to Go,’ Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year",
           "source": "Yahoo",
-          "timeAgo": "44m ago",
-          "url": "https://finnhub.io/api/news?id=1cb11fd9795d03ed742f11b421d54aced580b142ad9d534ef67e8a1dd1acabfa"
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=b2417dd6e5bebe1413edc1c4d13eace5a0bfd9baf1415826889dcc3f3a594764"
         },
         {
-          "headline": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+          "headline": "Citi’s names preferred software picks after AI summit",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=b69d47e18f6ed41fafbac6099ec65ed38f9dd7076d1be92ddb49e8c9d05144e0"
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=16ced24902287ad32442852669909bd34dafba6e5fee46eb87d5756f46c57928"
         }
       ],
       "earnings": [
@@ -426,12 +426,12 @@
     "AMZN": {
       "symbol": "AMZN",
       "type": "stock",
-      "price": 259.3,
-      "change": 9.01,
-      "changePercent": 3.5998,
+      "price": 259.43,
+      "change": 9.14,
+      "changePercent": 3.6518,
       "high": 260.3,
       "low": 253.87,
-      "open": 253.96,
+      "open": 254.8,
       "prevClose": 250.29,
       "name": "Amazon.com Inc",
       "sector": "Retail",
@@ -448,34 +448,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "NYC's Amazon bill could do more harm than good, fmr. Instacart president explains",
+          "headline": "New York Hits Amazon With New Delivery Rules. A Bigger Crackdown Could Be Coming.",
           "source": "Yahoo",
-          "timeAgo": "30m ago",
-          "url": "https://finnhub.io/api/news?id=a12673a83e926a86c05351912e1e38a7d52ffd357e17e42a39233478aebda510"
+          "timeAgo": "41m ago",
+          "url": "https://finnhub.io/api/news?id=fc8773c2b1e31ce1c156923b8ea718ce8ba63ffb621693f8cb1dff369cee4077"
         },
         {
-          "headline": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+          "headline": "New York City passes bill tightening oversight on Amazon delivery model",
+          "source": "Yahoo",
+          "timeAgo": "46m ago",
+          "url": "https://finnhub.io/api/news?id=bcacad3d827c8820accb078e359168405d808e5093bff052c5fb579ff8dcb70b"
+        },
+        {
+          "headline": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
+          "source": "Yahoo",
+          "timeAgo": "52m ago",
+          "url": "https://finnhub.io/api/news?id=4ac6ea0ea2a2a9327029698ada93195abaee320ca1707a1532956f9fc5052c05"
+        },
+        {
+          "headline": "NYC passes Mamdani-backed bill that Amazon said will make it move delivery operations out of the city",
+          "source": "Yahoo",
+          "timeAgo": "53m ago",
+          "url": "https://finnhub.io/api/news?id=6363a41510afe4566c95d4119ac6949d89fb5d011e91c15b2369a60e61b5da32"
+        },
+        {
+          "headline": "Sector Update: Tech Stocks Sharply Higher Late Afternoon",
           "source": "Yahoo",
           "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=5e51337b3ad73de41e4f9d5b74653a4ca5fa11b23efeede96f8eec0756e50408"
-        },
-        {
-          "headline": "Amazon Is Building Its Own AI Models. Is It Too Late for the Tech Giant to Catch Up?",
-          "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=e7432fdf7f47f50143e055d5c6cc8c57f58a81597ad0b7298986ca9caba28cb9"
-        },
-        {
-          "headline": "Susquehanna Sees Cerebras Stock at $150 and Ciena at $350",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=c122fb021b4b88c53c7cf46a2b550301eaa8e04398d065c7c96c39038b27fbae"
-        },
-        {
-          "headline": "PQShield extends early access to PQInsight, due to unprecedented demand for enterprise post-quantum cryptographic resilience",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=eedd9d64acc7d8b9ec1bc9615ca0788c3793aca073894a8964c54b6d9db2a25e"
+          "url": "https://finnhub.io/api/news?id=c4f01aaeacf17c4ce7b1793a63f53ee00ce5b56d3dbcf4846d6c737cb16dfd54"
         }
       ],
       "earnings": [
@@ -512,12 +512,12 @@
     "TSLA": {
       "symbol": "TSLA",
       "type": "stock",
-      "price": 377.36,
-      "change": 13.8,
-      "changePercent": 3.7958,
+      "price": 376.03,
+      "change": 12.47,
+      "changePercent": 3.43,
       "high": 381.13,
       "low": 371.08,
-      "open": 371.8225,
+      "open": 373.045,
       "prevClose": 363.56,
       "name": "Tesla Inc",
       "sector": "Automobiles",
@@ -534,34 +534,34 @@
       "sparklineData": [],
       "news": [
         {
+          "headline": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
+          "source": "Yahoo",
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=ad03ea27c72fdf81bf5e8bac93a8f619ba30bd378ff4ee7edfdbacb5132b8855"
+        },
+        {
+          "headline": "Meta Will Give Employees Monthly AI Token Budgets Starting in January",
+          "source": "Yahoo",
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=34c0da428293cccb5cf1bf62b9349167fcf56fb7189fde005198eab6bc3f0d75"
+        },
+        {
+          "headline": "Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?",
+          "source": "Yahoo",
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=844ce8da57f4e703ce8ab036e1f285cb286582c42cbf2743ab7c95e5dfab5bed"
+        },
+        {
           "headline": "Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
+          "timeAgo": "4h ago",
           "url": "https://finnhub.io/api/news?id=4ba010a8c4db3f6cc7dd8a9605222056ed3ca52fc1d2adca9eaf93b40007e9e1"
         },
         {
           "headline": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here’s How Much His Gain Has Grown",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
+          "timeAgo": "5h ago",
           "url": "https://finnhub.io/api/news?id=2f98c7d1096a84698241592c02a18f752912368b4226e7b51211f2461d1aa286"
-        },
-        {
-          "headline": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle",
-          "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=829e66d200b0643603aefbc857949d103d1a0cd6244737b8a4aa03ddd0d2b20a"
-        },
-        {
-          "headline": "Musk: “The Only Solution to Not Going Bankrupt Is Superintelligence Robots.” Tesla’s Optimus Has to Deliver",
-          "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=e6ffcb024780c3c4effd2477f1b90d731ff9572a448954d1197be0afb371c62c"
-        },
-        {
-          "headline": "SpaceX Share Price Predictions Dip as They Hit Trump Accounts for Kids",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=db259af93f042669a183accef0acdae6838e814f4fef5a4053efd9f7716ec77c"
         }
       ],
       "earnings": [
