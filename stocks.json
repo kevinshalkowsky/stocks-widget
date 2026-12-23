@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-23T19:29:38.724Z",
+  "updatedAt": "2026-12-23T21:55:06.368Z",
   "indexes": {
     "^GSPC": {
       "symbol": "^GSPC",
       "type": "index",
       "name": "S&P 500",
-      "asOf": "2026-12-23T19:29:34.000Z",
-      "price": 7358.11,
-      "change": 8.95,
-      "changePercent": 0.1218,
-      "high": 7362.87,
+      "asOf": "2026-12-23T21:31:24.000Z",
+      "price": 7378.44,
+      "change": 29.28,
+      "changePercent": 0.3984,
+      "high": 7380.31,
       "low": 7301.82,
       "open": 7316.93017578125,
       "prevClose": 7349.16015625,
       "week52High": 7844.52,
       "week52Low": 6316.91,
-      "volume": "1.1B",
+      "volume": "2.1B",
       "sparklineData": [
         7237.169921875,
         7201.08984375,
@@ -37,7 +37,7 @@
         7196.60009765625,
         7301.330078125,
         7349.16015625,
-        7358.10986328125
+        7378.43994140625
       ],
       "sector": "",
       "marketCap": "",
@@ -58,17 +58,17 @@
       "symbol": "^DJI",
       "type": "index",
       "name": "Dow Jones",
-      "asOf": "2026-12-23T19:29:34.000Z",
-      "price": 50018.49,
-      "change": 218.66,
-      "changePercent": 0.4391,
-      "high": 50053.99,
+      "asOf": "2026-12-23T21:35:03.000Z",
+      "price": 50106.46,
+      "change": 306.63,
+      "changePercent": 0.6157,
+      "high": 50118.84,
       "low": 49794.08,
       "open": 49840.12890625,
       "prevClose": 49799.828125,
       "week52High": 54744.33,
       "week52Low": 45057.28,
-      "volume": "232.7M",
+      "volume": "436.8M",
       "sparklineData": [
         49595.30859375,
         50018.69921875,
@@ -90,7 +90,7 @@
         48973.7890625,
         49574.62890625,
         49799.828125,
-        50018.48828125
+        50106.4609375
       ],
       "sector": "",
       "marketCap": "",
@@ -111,17 +111,17 @@
       "symbol": "^IXIC",
       "type": "index",
       "name": "Nasdaq",
-      "asOf": "2026-12-23T19:29:32.000Z",
-      "price": 24944.033,
-      "change": -73.25,
-      "changePercent": -0.2928,
-      "high": 24957.227,
+      "asOf": "2026-12-23T21:55:01.000Z",
+      "price": 25028.963,
+      "change": 11.68,
+      "changePercent": 0.0467,
+      "high": 25039.291,
       "low": 24659.3,
       "open": 24721.828125,
       "prevClose": 25017.279296875,
       "week52High": 27722.75,
       "week52Low": 20690.25,
-      "volume": "4.3B",
+      "volume": "6.5B",
       "sparklineData": [
         24089.560546875,
         23733.5390625,
@@ -143,7 +143,7 @@
         24420.1796875,
         24888.1796875,
         25017.279296875,
-        24944.033203125
+        25028.962890625
       ],
       "sector": "",
       "marketCap": "",
@@ -165,12 +165,12 @@
     "AAPL": {
       "symbol": "AAPL",
       "type": "stock",
-      "price": 342.91,
-      "change": 1.37,
-      "changePercent": 0.4011,
-      "high": 343.09,
+      "price": 342.43,
+      "change": 0.89,
+      "changePercent": 0.2606,
+      "high": 343.1079,
       "low": 340.38,
-      "open": 342.09,
+      "open": 342.47,
       "prevClose": 341.54,
       "name": "Apple Inc.",
       "sector": "Technology",
@@ -187,34 +187,34 @@
       "sparklineData": [],
       "news": [
         {
+          "headline": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+          "source": "Yahoo",
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=31c6a7ec9df4526549ff6f22ffda8c9d2f341e5be6dd3bf02116bd065a4a49f0"
+        },
+        {
+          "headline": "Here’s What Fueled Apple’s (AAPL) Outperformance in Q3",
+          "source": "Yahoo",
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=8fa4b5c82fe8870cd963089a5c316d8dfbbacf5fa6b4940464a1b6ad13a24053"
+        },
+        {
           "headline": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
+          "timeAgo": "4h ago",
           "url": "https://finnhub.io/api/news?id=450c5d29107ac16c5850ae286421f26e0db110bb4a81e803cad1f7cae2199d3c"
         },
         {
           "headline": "Apple Stock Leads the Magnificent Seven With a 26% Gain. Memory Costs Are Next",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
+          "timeAgo": "4h ago",
           "url": "https://finnhub.io/api/news?id=4b5cbaf04a195659bf8daac32c183ca8095eff6579511a6e5ad35dd5f9dd9dc5"
         },
         {
           "headline": "Are You Overpaying For Microsoft Stock Versus Its Rivals?",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
+          "timeAgo": "4h ago",
           "url": "https://finnhub.io/api/news?id=06c003e07765f3d0e9ddaa71a9aa33e0fd0e6736c45ede88f868f28111be6d86"
-        },
-        {
-          "headline": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=b57c20f998392b3f9a02d3ed72c9a7098564a9dae0b906f02333a690008c3f7b"
-        },
-        {
-          "headline": "Qualcomm Keeps Sliding: Tigress Financial Sees 76% Upside",
-          "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=92ce9e18ace38818365131cae2bb1cfe23791f9afab60c4d0080fdb80af4d016"
         }
       ],
       "earnings": [
@@ -251,12 +251,12 @@
     "GOOGL": {
       "symbol": "GOOGL",
       "type": "stock",
-      "price": 289.09,
-      "change": -0.83,
-      "changePercent": -0.2863,
-      "high": 290.735,
+      "price": 289.42,
+      "change": -0.5,
+      "changePercent": -0.1725,
+      "high": 290.25,
       "low": 286.89,
-      "open": 290.735,
+      "open": 289.69,
       "prevClose": 289.92,
       "name": "Alphabet Inc.",
       "sector": "Media",
@@ -273,34 +273,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
+          "headline": "Has Netflix outgrown its winning formula?",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=c55ef6f754eb462d5c68a1f6d784b970788dee5b1771227147f99f0504a0cf82"
+          "url": "https://finnhub.io/api/news?id=9edde89eafcb0889c2a7cd752a51938c3f1a48a29406a428a039a0676c3523f5"
         },
         {
-          "headline": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
+          "headline": "Google Tackles a Hidden Threat to Its AI Ambitions",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=450c5d29107ac16c5850ae286421f26e0db110bb4a81e803cad1f7cae2199d3c"
+          "url": "https://finnhub.io/api/news?id=a250a2b24ac227f33b1f652667cca6c4478c82b7968b30b96078d85e838eeb75"
         },
         {
-          "headline": "Are You Overpaying For Microsoft Stock Versus Its Rivals?",
+          "headline": "California Deals Alphabet's Waymo an Unexpected Blow",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=06c003e07765f3d0e9ddaa71a9aa33e0fd0e6736c45ede88f868f28111be6d86"
+          "url": "https://finnhub.io/api/news?id=d0b76135863dcf754ce082e8d4d70e3ef9abb98b6949926b172ae1a9b1d6dd30"
         },
         {
-          "headline": "Global Cognitive Media Market to Reach $45.48 Billion by 2031 as AI Adoption Accelerates | IBM, Google, AWS, Microsoft, and Salesforce Dominate",
+          "headline": "Sector Update: Consumer Stocks Advance in Afternoon Trading",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=ab7be5f8db3592bd5be5d3ddae265d64244abaedd6d03862d98d4aafd27e6f93"
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=b010c1481e67429ce645837b8bd73e470257d028ba0ed5ae2dd9ae0fcaece5a5"
         },
         {
-          "headline": "Is AI A Bubble? Ask Microsoft, Alphabet, Meta, Amazon",
+          "headline": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=4d6e8de101d6b74073f1b226d78a98a190599d3ad9487bda27ef571e919dd397"
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=31c6a7ec9df4526549ff6f22ffda8c9d2f341e5be6dd3bf02116bd065a4a49f0"
         }
       ],
       "earnings": [
@@ -337,12 +337,12 @@
     "MSFT": {
       "symbol": "MSFT",
       "type": "stock",
-      "price": 458.79,
-      "change": -0.12,
-      "changePercent": -0.0261,
+      "price": 460.21,
+      "change": 1.3,
+      "changePercent": 0.2833,
       "high": 460.3199,
       "low": 454.6,
-      "open": 458.79,
+      "open": 458.58,
       "prevClose": 458.91,
       "name": "Microsoft Corporation",
       "sector": "Technology",
@@ -359,34 +359,34 @@
       "sparklineData": [],
       "news": [
         {
+          "headline": "Google Tackles a Hidden Threat to Its AI Ambitions",
+          "source": "Yahoo",
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=a250a2b24ac227f33b1f652667cca6c4478c82b7968b30b96078d85e838eeb75"
+        },
+        {
+          "headline": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China",
+          "source": "Yahoo",
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=ab415913d625afcd44f35336dd4954a90b574ea97bc9ef477a33dc5a84ccd659"
+        },
+        {
+          "headline": "Azure Cloud Strength and AI Adoption Propel Microsoft (MSFT) to Top Portfolio Contributor",
+          "source": "Yahoo",
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=869afc827bf0ac8cb824943cdcbde2376e10ca80161897d15df760e1cac267bd"
+        },
+        {
           "headline": "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
+          "timeAgo": "4h ago",
           "url": "https://finnhub.io/api/news?id=9cde032eee1c40fdd1117a328c403a0351a1a6f52ff590056cf93fda002fe5bd"
         },
         {
-          "headline": "Microsoft Corporation (MSFT) Is Expanding Its AI Infrastructure as Azure Growth Accelerates",
+          "headline": "Opinion: 2028 AI Capex Reaches $2 Trillion or “Goes Down to 1 Trillion,” per Sonu Varghese. Nvidia Needs $2 Trillion",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=276fe8071bce22c00ebc28c45b06e8fe725641e60d87b97d94bcd177f962f236"
-        },
-        {
-          "headline": "What Has Oracle Stopped Telling Its Shareholders?",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=2c49154c0441a08c21d65d359aa522ba0223a64c775f9898144ca18a759216d5"
-        },
-        {
-          "headline": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=450c5d29107ac16c5850ae286421f26e0db110bb4a81e803cad1f7cae2199d3c"
-        },
-        {
-          "headline": "Are You Overpaying For Microsoft Stock Versus Its Rivals?",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=06c003e07765f3d0e9ddaa71a9aa33e0fd0e6736c45ede88f868f28111be6d86"
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=1f8758139b4201694c2066bfd55b772746f4f70abf527fd14e2072f1cea1a7df"
         }
       ],
       "earnings": [
@@ -423,12 +423,12 @@
     "AMZN": {
       "symbol": "AMZN",
       "type": "stock",
-      "price": 272.25,
-      "change": -0.58,
-      "changePercent": -0.2126,
-      "high": 273.2,
+      "price": 273.24,
+      "change": 0.41,
+      "changePercent": 0.1503,
+      "high": 273.5,
       "low": 270.01,
-      "open": 273.1125,
+      "open": 273.1,
       "prevClose": 272.83,
       "name": "Amazon.com Inc",
       "sector": "Retail",
@@ -445,34 +445,34 @@
       "sparklineData": [],
       "news": [
         {
+          "headline": "AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers",
+          "source": "Yahoo",
+          "timeAgo": "2h ago",
+          "url": "https://finnhub.io/api/news?id=c230f45648c92ec0409748708043b1fd7408336979bbc7adea1b0622d5bab201"
+        },
+        {
+          "headline": "Why Jensen Huang's apology tour doesn't matter",
+          "source": "Yahoo",
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=330a99fd4189b62471a119c163a155dbf6718096c29b0847097de8f0fae07ab8"
+        },
+        {
+          "headline": "Amazon's Anthropic Stake Gained About $14 Billion This Morning. Amazon Stock Barely Moved",
+          "source": "Yahoo",
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=23f8888d0fc5fc0eaec64d6917c516dbdbbb1bbb2845a31aef6f7e9bfdeed258"
+        },
+        {
           "headline": "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’",
           "source": "Yahoo",
-          "timeAgo": "1h ago",
+          "timeAgo": "4h ago",
           "url": "https://finnhub.io/api/news?id=9cde032eee1c40fdd1117a328c403a0351a1a6f52ff590056cf93fda002fe5bd"
         },
         {
-          "headline": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
+          "headline": "Opinion: 2028 AI Capex Reaches $2 Trillion or “Goes Down to 1 Trillion,” per Sonu Varghese. Nvidia Needs $2 Trillion",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=c55ef6f754eb462d5c68a1f6d784b970788dee5b1771227147f99f0504a0cf82"
-        },
-        {
-          "headline": "Top Internet Retailers Ranked for Holiday Shopping by Bank of America",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=d81422ac83f596dd62d2a94f14171796f082881dc3129b54a2917142b0290b61"
-        },
-        {
-          "headline": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=450c5d29107ac16c5850ae286421f26e0db110bb4a81e803cad1f7cae2199d3c"
-        },
-        {
-          "headline": "Two lawmakers — one Republican and one Democrat — disclose purchases of Anthropic stock",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=86e1fc1113c98b1779e3feae05caad7d2332bdd358be1a5bf32957eaa91a911d"
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=1f8758139b4201694c2066bfd55b772746f4f70abf527fd14e2072f1cea1a7df"
         }
       ],
       "earnings": [
@@ -509,12 +509,12 @@
     "TSLA": {
       "symbol": "TSLA",
       "type": "stock",
-      "price": 393.47,
-      "change": 1.31,
-      "changePercent": 0.334,
-      "high": 394.8,
+      "price": 394.02,
+      "change": 1.86,
+      "changePercent": 0.4743,
+      "high": 394.99,
       "low": 385.16,
-      "open": 391.0275,
+      "open": 391.635,
       "prevClose": 392.16,
       "name": "Tesla Inc",
       "sector": "Automobiles",
@@ -531,34 +531,34 @@
       "sparklineData": [],
       "news": [
         {
-          "headline": "Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One.",
-          "source": "Yahoo",
-          "timeAgo": "1h ago",
-          "url": "https://finnhub.io/api/news?id=de436a2919a74fd458caab0e58ab9cd8d17d917a8804bd789f4364477e794e08"
-        },
-        {
-          "headline": "Is Ford Stock Ready For A $2.2 Billion Germany Bill?",
+          "headline": "SpaceX Stock Gets a Boost as Dan Ives Raises Price Target After Starship’s First Full Recovery",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=a9ce1f0b6a76f3a8af926a9999504f514e805a589bd33a2e1b9e4e7de509b6d5"
+          "url": "https://finnhub.io/api/news?id=a52d07ae965789ba414db5e12ca1d5dfad8c66c5b3dc3c51282bfd03b5f65483"
         },
         {
-          "headline": "Tesla Stock Struggles to Reclaim $400 as Legal Risks and Delivery Fears Mount",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=23bfa2c5cd17b68663f6e77b69115f960860e761425f3316c604afa4138bd451"
-        },
-        {
-          "headline": "Tesla Reportedly Looks To Enter Robotaxi Race In Germany – Hamburg Rollout Eyed In 2027",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=597d94967fae10df8c1bf222d8902847f24de2e57a6f05b881559342a40520a8"
-        },
-        {
-          "headline": "‘Tesla Went From Zero to 2M Cars/Year,’ Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year",
+          "headline": "Sector Update: Consumer Stocks Advance in Afternoon Trading",
           "source": "Yahoo",
           "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=68ef5254a1386ea2c09e0bdbca3ab8c9f3618f7f429d3f0f8f2be8daae05388e"
+          "url": "https://finnhub.io/api/news?id=b010c1481e67429ce645837b8bd73e470257d028ba0ed5ae2dd9ae0fcaece5a5"
+        },
+        {
+          "headline": "Cybercab Arrives On Its Own: Tesla Begins Personal Deliveries Of Steering-Wheel-Less Vehicle In Austin",
+          "source": "Yahoo",
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=2459d0d332268688c8dadaaab28e55c54ee316aa7c8736eb375399f8ed679caf"
+        },
+        {
+          "headline": "Elon Musk’s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe",
+          "source": "Yahoo",
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=1d3be50a4191cc1a17c19445cb9f03379d1186dcf059b73dbf8c6362bdd63cfc"
+        },
+        {
+          "headline": "Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters",
+          "source": "Yahoo",
+          "timeAgo": "3h ago",
+          "url": "https://finnhub.io/api/news?id=d735c6231d291fae7d876dc6044275c14e59295c316d9def2f90d60f7ccf5e1f"
         }
       ],
       "earnings": [
