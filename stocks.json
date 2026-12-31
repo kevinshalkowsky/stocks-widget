@@ -1,23 +1,22 @@
 {
-  "updatedAt": "2026-12-30T20:06:28.591Z",
+  "updatedAt": "2026-12-31T00:59:59.473Z",
   "indexes": {
     "^GSPC": {
       "symbol": "^GSPC",
       "type": "index",
       "name": "S&P 500",
-      "asOf": "2026-12-30T20:06:25.000Z",
-      "price": 7310.54,
-      "change": -82.86,
-      "changePercent": -1.1207,
+      "asOf": "2026-12-30T21:31:57.000Z",
+      "price": 7331.44,
+      "change": -61.96,
+      "changePercent": -0.838,
       "high": 7401.7,
       "low": 7300.64,
       "open": 7397.31982421875,
       "prevClose": 7393.39990234375,
       "week52High": 7844.52,
       "week52Low": 6316.91,
-      "volume": "1.1B",
+      "volume": "2.0B",
       "sparklineData": [
-        7344.72998046875,
         7404.2001953125,
         7401.259765625,
         7405.97998046875,
@@ -38,7 +37,7 @@
         7430.93017578125,
         7418.97021484375,
         7393.39990234375,
-        7310.5400390625
+        7331.43994140625
       ],
       "sector": "",
       "marketCap": "",
@@ -59,19 +58,18 @@
       "symbol": "^DJI",
       "type": "index",
       "name": "Dow Jones",
-      "asOf": "2026-12-30T20:06:25.000Z",
-      "price": 49887.69,
-      "change": -568.25,
-      "changePercent": -1.1262,
+      "asOf": "2026-12-30T21:32:20.000Z",
+      "price": 49962.51,
+      "change": -493.43,
+      "changePercent": -0.9779,
       "high": 50495.69,
       "low": 49858.83,
       "open": 50448.66015625,
       "prevClose": 50455.94140625,
       "week52High": 54744.33,
       "week52Low": 45057.28,
-      "volume": "228.1M",
+      "volume": "366.9M",
       "sparklineData": [
-        50823.73046875,
         50935.328125,
         51257.3203125,
         51156.87109375,
@@ -92,7 +90,7 @@
         50539.1484375,
         50481.921875,
         50455.94140625,
-        49887.69140625
+        49962.51171875
       ],
       "sector": "",
       "marketCap": "",
@@ -113,19 +111,18 @@
       "symbol": "^IXIC",
       "type": "index",
       "name": "Nasdaq",
-      "asOf": "2026-12-30T20:06:24.000Z",
-      "price": 24624.21,
-      "change": -312.12,
-      "changePercent": -1.2517,
+      "asOf": "2026-12-30T22:15:59.000Z",
+      "price": 24729.818,
+      "change": -206.51,
+      "changePercent": -0.8281,
       "high": 24999.65,
       "low": 24565.922,
       "open": 24973.01953125,
       "prevClose": 24936.330078125,
       "week52High": 27722.75,
       "week52Low": 20690.25,
-      "volume": "5.3B",
+      "volume": "7.0B",
       "sparklineData": [
-        24479.2109375,
         24800.05078125,
         24689.009765625,
         24773.01953125,
@@ -146,7 +143,7 @@
         25187.150390625,
         25090.630859375,
         24936.330078125,
-        24624.2109375
+        24729.818359375
       ],
       "sector": "",
       "marketCap": "",
@@ -168,56 +165,56 @@
     "AAPL": {
       "symbol": "AAPL",
       "type": "stock",
-      "price": 338.77,
-      "change": -4.63,
-      "changePercent": -1.3483,
+      "price": 339.98,
+      "change": -3.42,
+      "changePercent": -0.9959,
       "high": 343.18,
       "low": 338.12,
-      "open": 342.35,
+      "open": 342.28,
       "prevClose": 343.4,
       "name": "Apple Inc.",
       "sector": "Technology",
-      "marketCap": "$5.00T",
+      "marketCap": "$4.99T",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AAPL.png",
       "week52High": 360.83,
       "week52Low": 243.42,
-      "beta": 1.0941818,
-      "peRatio": 37.7952,
+      "beta": 1.0952203,
+      "peRatio": 37.7556,
       "eps": 8.9791,
       "dividendYield": "0.51%",
-      "volume": "48.3M",
-      "avgVolume": "43.1M",
+      "volume": "45.7M",
+      "avgVolume": "42.9M",
       "sparklineData": [],
       "news": [
         {
-          "headline": "Apple's memory costs are surging — why that's a warning for Micron and Samsung",
+          "headline": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=e1b005e9f058aae1720fd0de3e1f14d597f39e49ebb9eb6efe5fe83996f59be7"
+        },
+        {
+          "headline": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
+          "source": "Yahoo",
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=149f161948cce91135eb21611b0f1b515c163f400b9845dab148bdb9b6c70fc1"
+        },
+        {
+          "headline": "Your Apple iPhone upgrade may soon get more expensive",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=07fdfd160dfb73ded54705112084421d9812e78159c802b5e0013301c00a30a3"
+          "url": "https://finnhub.io/api/news?id=29b667b6dd40cceaa9312907cfa86b903b65eba6074261dce9ff29493a2679e3"
         },
         {
-          "headline": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
+          "headline": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=af884671e58ad21543132af3fe5c1f099f19b4bfef8eec5f0b0551b0bc054406"
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=2b6f64d218ade88e5b8407d0bdd59de897229d86cddaeaee228eb690d04a7ea9"
         },
         {
-          "headline": "Alphabet Is Down 11% in 2026 While Apple Is Up 26%: Which Is the Better Buy?",
+          "headline": "Netflix Stock Fell A Third, Its Business Did Not",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=46eb757fd7a178fd8f93ab79abab250ce5870a838df047f0f5ada8cd8ec841e1"
-        },
-        {
-          "headline": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
-          "source": "Yahoo",
-          "timeAgo": "5h ago",
-          "url": "https://finnhub.io/api/news?id=34a57b17f4089892249b31fc2386a14174ef58a6bb2526be7fcb8fba85a35bb5"
-        },
-        {
-          "headline": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
-          "source": "Yahoo",
-          "timeAgo": "5h ago",
-          "url": "https://finnhub.io/api/news?id=fb67061a400de307ae7fc7606d3ef2492c3453030c567010d08d4edc219a8b83"
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=a9bd95b7948ce21d981cba676d9c0eb3582af657141514888759d5d89c6a4e70"
         }
       ],
       "earnings": [
@@ -254,56 +251,56 @@
     "GOOGL": {
       "symbol": "GOOGL",
       "type": "stock",
-      "price": 281.05,
-      "change": -4.5,
-      "changePercent": -1.5759,
+      "price": 282.05,
+      "change": -3.5,
+      "changePercent": -1.2257,
       "high": 285.19,
       "low": 279.84,
-      "open": 284.5875,
+      "open": 284.975,
       "prevClose": 285.55,
       "name": "Alphabet Inc.",
       "sector": "Media",
-      "marketCap": "$3.51T",
+      "marketCap": "$3.47T",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/GOOG.png",
       "week52High": 408.61,
       "week52Low": 259,
-      "beta": 1.2124758,
-      "peRatio": 26.6692,
+      "beta": 1.2138681,
+      "peRatio": 26.2176,
       "eps": 10.807,
       "dividendYield": "",
-      "volume": "30.4M",
+      "volume": "29.4M",
       "avgVolume": "31.9M",
       "sparklineData": [],
       "news": [
         {
-          "headline": "BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense”",
+          "headline": "Rubrik stock hits record high, leaving bullish Wall Street analysts behind",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=6ef6e93aa3130733e9666261361ce5cdf98b88ce0b973208719a6f6e9c545638"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=9e415166976d14abb9bc5699f1aedbebae2db01b1f4854ebf2ecd374ae5ab117"
         },
         {
-          "headline": "Wall Street Sees 40% Upside in Amazon. Here’s Why.",
+          "headline": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=b6e69eb8702a2f9f77b6eabbeac65deadffefc85884f578dc062bfb4346bb5af"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=df3bfcc922777a7808a2691ab09bad73a33b27cb0981d3d54f509f6277d534e3"
         },
         {
-          "headline": "Warren Buffett's Successor, Greg Abel, Has Been Betting Big on These 3 Stocks",
+          "headline": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=41241b328da762fe215f5b54a92f8d48c2f7c3ae4d9d55653c7b44f0bb3c4332"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=2600a106464fb121300d2d43a7e27c868cc78bf0ebd27c25c316bb11d29d24e3"
         },
         {
-          "headline": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
+          "headline": "Google Could Match Nvidia's AI Chip Production in 2027",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=26ae9049f2ff268de83ddebacc3a19e80ee3c7427aeb2a4e71fec5688eaa285e"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=96259c04d275d1b48b344965929e3c1c2f17cd63a65ee6c0cd3e3a0d5507c71e"
         },
         {
-          "headline": "Update: Market Chatter: FBI to Investigate Cyber Attack Into Google's Gemini AI Testing Environment",
+          "headline": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=ce1ae941ca897e280a0df125cdf21a12dda469d32a572c10bb5f5acfb4c2efd0"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=2b0e6f2d1f5bc863d7f37c6716196b4e9739b0251d2c61e5520089a173d9fd85"
         }
       ],
       "earnings": [
@@ -340,56 +337,56 @@
     "MSFT": {
       "symbol": "MSFT",
       "type": "stock",
-      "price": 459.64,
-      "change": -2.2,
-      "changePercent": -0.4764,
+      "price": 462.17,
+      "change": 0.33,
+      "changePercent": 0.0715,
       "high": 467.22,
       "low": 457.77,
-      "open": 460.91,
+      "open": 460.44,
       "prevClose": 461.84,
       "name": "Microsoft Corporation",
       "sector": "Technology",
-      "marketCap": "$3.44T",
+      "marketCap": "$3.43T",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MSFT.png",
       "week52High": 559.15,
       "week52Low": 349.2,
-      "beta": 1.065303,
-      "peRatio": 25.7479,
+      "beta": 1.0668818,
+      "peRatio": 25.6429,
       "eps": 17.9457,
       "dividendYield": "0.79%",
-      "volume": "26.5M",
-      "avgVolume": "24.5M",
+      "volume": "25.0M",
+      "avgVolume": "24.4M",
       "sparklineData": [],
       "news": [
         {
-          "headline": "Wall Street Sees 40% Upside in Amazon. Here’s Why.",
+          "headline": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=b6e69eb8702a2f9f77b6eabbeac65deadffefc85884f578dc062bfb4346bb5af"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=46698933cd193c73063b13d569641e7824e80739a54778be5bef7f1843613c52"
         },
         {
-          "headline": "Anthropic’s Business Uptake Was “Vastly Outpacing” OpenAI’s, per Scott Galloway. That’s Great News for Amazon and Alphabet",
+          "headline": "Google Could Match Nvidia's AI Chip Production in 2027",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=ca8aa759a06468bf945a752d58e003243e6e7e604b502f2b05802c9e2113b7db"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=96259c04d275d1b48b344965929e3c1c2f17cd63a65ee6c0cd3e3a0d5507c71e"
         },
         {
-          "headline": "What Did SentinelOne Tell You Before Its Stock Ran?",
+          "headline": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=b1155c0f385c3554c281bd7ea88208c81869d3de703a81f2855cc248e4f30e53"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=2b0e6f2d1f5bc863d7f37c6716196b4e9739b0251d2c61e5520089a173d9fd85"
         },
         {
-          "headline": "Oracle Is Down 39.9% in 2026 After a $24.4 Billion Cash Burn: Buy the Dip, or Wait?",
+          "headline": "Opinion: Anthropic “Is Going to Be Worth More” Than OpenAI, per Scott Galloway. Microsoft Holds the Weaker Stake",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=372136393798c1e239076e24a0b78bea21284b21a6f9f04b982c22460c3b63f0"
+          "url": "https://finnhub.io/api/news?id=52fcc83138300bcb616fbbe4db99abdb0fa519901302ac09d167d46c52fa3458"
         },
         {
-          "headline": "Nebius Is Worth $27 Billion and Wants to Spend Up to $45 Billion Next Year. Buy or Sell?",
+          "headline": "Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason",
           "source": "Yahoo",
           "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=43cdba117a047fdbd4da0aaf0f1e663a6a9a2b5e41e7f155ce23c033d6cf38da"
+          "url": "https://finnhub.io/api/news?id=07c874ceff6f64ca5e31c6788e497a22db51dca8917850a9269021f1bfca1b30"
         }
       ],
       "earnings": [
@@ -426,12 +423,12 @@
     "AMZN": {
       "symbol": "AMZN",
       "type": "stock",
-      "price": 270.9,
-      "change": -3.09,
-      "changePercent": -1.1278,
+      "price": 271.84,
+      "change": -2.15,
+      "changePercent": -0.7847,
       "high": 275.43,
       "low": 269.94,
-      "open": 274.205,
+      "open": 274.48,
       "prevClose": 273.99,
       "name": "Amazon.com Inc",
       "sector": "Retail",
@@ -439,43 +436,43 @@
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AMZN.png",
       "week52High": 287.2,
       "week52Low": 196,
-      "beta": 1.4934323,
-      "peRatio": 38.1516,
+      "beta": 1.4919497,
+      "peRatio": 38.1446,
       "eps": 7.1737,
       "dividendYield": "",
-      "volume": "40.3M",
-      "avgVolume": "40.4M",
+      "volume": "38.3M",
+      "avgVolume": "40.2M",
       "sparklineData": [],
       "news": [
         {
-          "headline": "Wall Street Sees 40% Upside in Amazon. Here’s Why.",
+          "headline": "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each",
           "source": "Yahoo",
           "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=b6e69eb8702a2f9f77b6eabbeac65deadffefc85884f578dc062bfb4346bb5af"
+          "url": "https://finnhub.io/api/news?id=159cb473883783e5c21ba64c86a9b3928ddc12f441d86233b2307aed100be074"
         },
         {
-          "headline": "Anthropic’s Business Uptake Was “Vastly Outpacing” OpenAI’s, per Scott Galloway. That’s Great News for Amazon and Alphabet",
-          "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=ca8aa759a06468bf945a752d58e003243e6e7e604b502f2b05802c9e2113b7db"
-        },
-        {
-          "headline": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+          "headline": "Goldman Sees Amazon’s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025",
           "source": "Yahoo",
           "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=d02d067563338cf80e44a9d5fc1e8d3b14b6938f4837a3ff794c85b42de7bb38"
+          "url": "https://finnhub.io/api/news?id=865675de4575b5621a3cfabba5f0d80f39e85363f0d7417a684791247a9600c7"
         },
         {
-          "headline": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
+          "headline": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=af884671e58ad21543132af3fe5c1f099f19b4bfef8eec5f0b0551b0bc054406"
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=5177a5c7688df4f0f6e02bca11ee6b86f9d03bb238151f18216087769183db0b"
         },
         {
-          "headline": "Voters Sided Against Data Centers in 40 of 41 Ballot Measures. That’s a Risk to Nvidia’s Buyers",
+          "headline": "Netflix Stock Fell A Third, Its Business Did Not",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=db06c632241e7c901cb864b3b6e9b5aa6a60ad12428b93e2242a31bdcc216588"
+          "timeAgo": "4h ago",
+          "url": "https://finnhub.io/api/news?id=a9bd95b7948ce21d981cba676d9c0eb3582af657141514888759d5d89c6a4e70"
+        },
+        {
+          "headline": "Is Walmart Stock Really That Expensive?",
+          "source": "Yahoo",
+          "timeAgo": "5h ago",
+          "url": "https://finnhub.io/api/news?id=8151b00054a32f5d64b260ec026ec65ce889cbfba57cef34ef5743cdf0fee91a"
         }
       ],
       "earnings": [
@@ -512,56 +509,56 @@
     "TSLA": {
       "symbol": "TSLA",
       "type": "stock",
-      "price": 384.31,
-      "change": 0.07,
-      "changePercent": 0.0182,
+      "price": 387.54,
+      "change": 3.3,
+      "changePercent": 0.8588,
       "high": 390.5,
       "low": 382.33,
-      "open": 386.5,
+      "open": 388,
       "prevClose": 384.24,
       "name": "Tesla Inc",
       "sector": "Automobiles",
-      "marketCap": "$1.53T",
+      "marketCap": "$1.52T",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/TSLA.png",
-      "week52High": 489.09,
+      "week52High": 469.4,
       "week52Low": 297.38,
-      "beta": 1.7391558,
-      "peRatio": 409.9866,
+      "beta": 1.7413651,
+      "peRatio": 401.9749,
       "eps": 1.0754,
       "dividendYield": "",
-      "volume": "28.9M",
-      "avgVolume": "36.4M",
+      "volume": "26.1M",
+      "avgVolume": "36.3M",
       "sparklineData": [],
       "news": [
         {
-          "headline": "SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok",
+          "headline": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
           "source": "Yahoo",
-          "timeAgo": "2h ago",
-          "url": "https://finnhub.io/api/news?id=25e6c367ac2618887ce49be0855e9d0c0e8a81e29256dd5a5da6b5e1384c504d"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=2600a106464fb121300d2d43a7e27c868cc78bf0ebd27c25c316bb11d29d24e3"
         },
         {
-          "headline": "Elon Musk’s Tesla has a problem customers may not see coming",
+          "headline": "Musk: Sun-Powered AI Could Be “Quadrillions More Than Human.” SpaceX’s Valuation Rides on Putting It in Orbit",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=fa4dc684df6abfe685ce5f93736e2976a8fe837fd3e42386d6059652c7c9957e"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=87c35a62687dded43fc35416bf1a6af447407f469d93ff6bd16d40046c54d6b5"
         },
         {
-          "headline": "What Owning a Tesla Actually Costs After 100K Miles",
+          "headline": "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=db94ae7f8ea00041a405b8cc4fe78552d89e0fc3a13a5ba27c2145a1bdf70cd5"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=b884fea8ec7c33ad33f083ec8cb5cbed36568d0c983af728785741f4bf357a31"
         },
         {
-          "headline": "Elon Musk Called AI ‘Labs’ ‘Extremely Pretentious’ This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic’s AI to Train Grok",
+          "headline": "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=9b22a0a2ed95633c0caf558c0da8ca9b0f0b02b669e9108dfac865e73aef8163"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=eb0c8ad8da30e35f987775f1b0e4a5087aba933d6e92716cb194650be66c1d38"
         },
         {
-          "headline": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
+          "headline": "Roundhill CEO Delivers Blunt Warning to Tesla Stock Investors",
           "source": "Yahoo",
-          "timeAgo": "3h ago",
-          "url": "https://finnhub.io/api/news?id=6237fb45599bc2593ee34a6699f3fa2801a8c02d00fa4359144f9618d05e82e4"
+          "timeAgo": "1h ago",
+          "url": "https://finnhub.io/api/news?id=134201087249aae6de3f3d6b99c53f6184f1ddf88bb661b2552c774ff18d85c1"
         }
       ],
       "earnings": [
